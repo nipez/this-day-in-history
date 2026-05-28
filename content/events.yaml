@@ -1,0 +1,556 @@
+# This Day in History — curated family content (30-day seed)
+# Keys: MM-DD. reading_level: grade_3 | grade_5
+# quiz.type: timeline | true_false | match | order
+
+events:
+  "01-01":
+    title_kid: "The day the world got a fresh start!"
+    year: 1863
+    theme: courage
+    summary_30s: "On New Year's Day, President Lincoln said the Emancipation Proclamation would free enslaved people in rebel states. It was a huge step toward freedom for millions."
+    wow_facts:
+      - "It didn't free everyone overnight — but it changed the direction of the country."
+      - "Enslaved people in Texas weren't told until June 1865 — that's why Juneteenth matters."
+      - "Lincoln called it 'an act of justice.'"
+    map: { lat: 38.9, lng: -77.0, label: "Washington, D.C." }
+    people:
+      - { name: "Abraham Lincoln", role: "U.S. President" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "The Emancipation Proclamation took effect on January 1, 1863.", correct: true }
+        - { text: "It instantly ended slavery in every U.S. state that same day.", correct: false }
+        - { text: "The proclamation applied to states fighting against the Union.", correct: true }
+    sources:
+      - "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation"
+
+  "01-15":
+    title_kid: "The day a brave pilot landed on water!"
+    year: 2009
+    theme: courage
+    summary_30s: "Captain Chesley 'Sully' Sullenberger landed US Airways Flight 1549 on the Hudson River in New York after birds struck both engines. Everyone on board survived."
+    wow_facts:
+      - "He had only about 3 minutes to decide what to do."
+      - "All 155 people survived — that's why people call it the 'Miracle on the Hudson.'"
+      - "Rescue boats and ferries reached the plane in minutes."
+    map: { lat: 40.75, lng: -74.0, label: "Hudson River, New York" }
+    quiz:
+      type: order
+      items: ["Birds hit the engines", "Pilot chose the river", "Everyone evacuated safely"]
+    sources:
+      - "https://www.ntsb.gov/investigations/Pages/DCA09MA018.aspx"
+
+  "01-27":
+    title_kid: "The day we remember the Holocaust"
+    year: 1945
+    theme: courage
+    sensitive: true
+    summary_30s: "On January 27, 1945, Soviet soldiers liberated Auschwitz, a Nazi concentration camp. Today we remember victims and promise to stand against hatred."
+    wow_facts:
+      - "International Holocaust Remembrance Day is January 27."
+      - "Millions of Jewish people and others were murdered — we honor their memory."
+      - "Museums and survivors help us learn so it never happens again."
+    map: { lat: 50.03, lng: 19.2, label: "Oświęcim, Poland" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "January 27 marks the liberation of Auschwitz.", correct: true }
+        - { text: "Remembering history helps us fight prejudice today.", correct: true }
+        - { text: "The Holocaust was a small, local conflict.", correct: false }
+    sources:
+      - "https://www.un.org/en/holocaustremembrance"
+
+  "02-04":
+    title_kid: "The day music brought people together"
+    year: 2004
+    theme: arts
+    summary_30s: "Facebook launched on February 4, 2004, from a college dorm. It changed how billions of people connect — for better and worse!"
+    wow_facts:
+      - "It started as 'Thefacebook' at Harvard."
+      - "Mark Zuckerberg was 19 when it launched."
+      - "Today, social media shapes how families and friends stay in touch."
+    map: { lat: 42.37, lng: -71.12, label: "Cambridge, Massachusetts" }
+    quiz:
+      type: timeline
+      years: [2002, 2004, 2010]
+      labels: ["Before launch", "Facebook opens", "Billions of users"]
+    sources:
+      - "https://www.history.com/this-day-in-history/facebook-launches"
+
+  "02-11":
+    title_kid: "The day a great inventor was born"
+    year: 1847
+    theme: invention
+    summary_30s: "Thomas Edison was born on February 11, 1847. He held over 1,000 patents, including the practical light bulb and the phonograph."
+    wow_facts:
+      - "His lab in Menlo Park, New Jersey, was called an 'invention factory.'"
+      - "He said genius is '1% inspiration and 99% perspiration.'"
+      - "He also helped create motion pictures."
+    map: { lat: 40.57, lng: -74.36, label: "Menlo Park, New Jersey" }
+    quiz:
+      type: match
+      pairs:
+        - { left: "Light bulb", right: "Bright nights at home" }
+        - { left: "Phonograph", right: "First sound recordings" }
+        - { left: "Motion pictures", right: "Movies begin" }
+    sources:
+      - "https://www.loc.gov/collections/edison-motion-pictures-and-sound-recordings/articles-and-essays/edison-biography/"
+
+  "03-14":
+    title_kid: "The day we celebrate circles!"
+    year: 1988
+    theme: science
+    summary_30s: "Pi Day is March 14 (3.14…) — the ratio of a circle's circumference to its diameter. Physicist Larry Shaw started Pi Day celebrations at a science museum in 1988."
+    wow_facts:
+      - "Pi goes on forever without repeating."
+      - "Einstein's birthday is also March 14!"
+      - "People celebrate with pie — because it sounds like 'pi'!"
+    map: { lat: 37.77, lng: -122.42, label: "San Francisco Exploratorium" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "Pi is approximately 3.14.", correct: true }
+        - { text: "Pi is the same for every circle size.", correct: true }
+        - { text: "Pi equals exactly 3.", correct: false }
+    sources:
+      - "https://www.piday.org/"
+
+  "03-25":
+    title_kid: "The day a famous march began"
+    year: 1965
+    theme: courage
+    summary_30s: "On March 25, 1965, Dr. Martin Luther King Jr. led thousands on the final leg of the Selma to Montgomery march for voting rights in Alabama."
+    wow_facts:
+      - "The march was about 54 miles long."
+      - "President Johnson signed the Voting Rights Act later that year."
+      - "Peaceful protest helped change unfair laws."
+    map: { lat: 32.37, lng: -86.3, label: "Montgomery, Alabama" }
+    people:
+      - { name: "Martin Luther King Jr.", role: "Civil rights leader" }
+    quiz:
+      type: order
+      items: ["Marchers left Selma", "They walked to Montgomery", "Voting rights laws strengthened"]
+    sources:
+      - "https://www.nps.gov/semo/learn/historyculture/index.htm"
+
+  "04-12":
+    title_kid: "The day humans first walked in space!"
+    year: 1961
+    theme: science
+    summary_30s: "Soviet cosmonaut Yuri Gagarin became the first human in space on April 12, 1961, orbiting Earth in the Vostok 1 spacecraft."
+    wow_facts:
+      - "His flight lasted about 108 minutes."
+      - "April 12 is now International Day of Human Space Flight."
+      - "Eight years later, Americans landed on the Moon."
+    map: { lat: 55.75, lng: 37.62, label: "Moscow, Soviet Union" }
+    quiz:
+      type: timeline
+      years: [1957, 1961, 1969]
+      labels: ["First satellite", "First human in space", "Moon landing"]
+    sources:
+      - "https://www.un.org/en/observances/human-spaceflight-day"
+
+  "04-15":
+    title_kid: "The day a ship sank — and safety changed"
+    year: 1912
+    theme: world
+    sensitive: true
+    summary_30s: "The RMS Titanic sank in the North Atlantic on April 15, 1912, after hitting an iceberg. Over 1,500 people died. New safety rules for ships followed."
+    wow_facts:
+      - "The ship was called 'unsinkable' — but no ship truly is."
+      - "There weren't enough lifeboats for everyone."
+      - "International ice patrols began after the disaster."
+    map: { lat: 41.73, lng: -49.95, label: "North Atlantic Ocean" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "The Titanic hit an iceberg.", correct: true }
+        - { text: "Everyone on board survived.", correct: false }
+        - { text: "The tragedy led to better ship safety rules.", correct: true }
+    sources:
+      - "https://www.britannica.com/topic/Titanic"
+
+  "05-01":
+    title_kid: "The day workers' rights got a spotlight"
+    year: 1886
+    theme: world
+    summary_30s: "May Day (May 1) honors workers around the world. In 1886, labor rallies in Chicago pushed for an eight-hour workday."
+    wow_facts:
+      - "Many countries celebrate workers on May 1."
+      - "The eight-hour day movement changed how people work."
+      - "Unions help workers speak together for fair treatment."
+    map: { lat: 41.88, lng: -87.63, label: "Chicago, Illinois" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "May Day is linked to workers' rights.", correct: true }
+        - { text: "The eight-hour workday movement included Chicago.", correct: true }
+        - { text: "May Day celebrates only sports.", correct: false }
+    sources:
+      - "https://www.loc.gov/item/today-in-history/may-day/"
+
+  "05-20":
+    title_kid: "The day an aviator flew alone across the ocean!"
+    year: 1927
+    theme: courage
+    summary_30s: "Charles Lindbergh landed in Paris on May 20, 1927, after flying solo nonstop from New York — the first person to cross the Atlantic alone by plane."
+    wow_facts:
+      - "His plane was called the Spirit of St. Louis."
+      - "The flight took about 33½ hours."
+      - "Crowds in Paris cheered when he landed."
+    map: { lat: 48.86, lng: 2.35, label: "Paris, France" }
+    quiz:
+      type: order
+      items: ["Took off from New York", "Flew over the ocean alone", "Landed in Paris"]
+    sources:
+      - "https://www.nps.gov/museum/exhibits/lindbergh/"
+
+  "05-28":
+    title_kid: "The day a famous orange bridge opened!"
+    year: 1937
+    theme: invention
+    summary_30s: "The Golden Gate Bridge opened to pedestrians on May 27, 1937, in San Francisco. The next day, May 28, cars rolled across for the first time. It was once the longest suspension bridge in the world."
+    wow_facts:
+      - "It's painted 'International Orange' so ships can see it in fog."
+      - "The bridge spans about 1.7 miles over the Golden Gate strait."
+      - "Construction took about four years during the Great Depression."
+    map: { lat: 37.82, lng: -122.48, label: "San Francisco, California" }
+    quiz:
+      type: order
+      items: ["Towers rise from the water", "Cables are spun across the strait", "The deck opens to traffic"]
+    sources:
+      - "https://www.goldengate.org/bridge/history-research/this-day-in-history/"
+
+  "06-19":
+    title_kid: "Juneteenth — freedom finally announced"
+    year: 1865
+    theme: courage
+    summary_30s: "On June 19, 1865, Union troops arrived in Galveston, Texas, and announced that enslaved people were free — more than two years after the Emancipation Proclamation."
+    wow_facts:
+      - "Juneteenth is now a U.S. federal holiday."
+      - "Families celebrate with food, music, and community."
+      - "The name blends 'June' and 'nineteenth.'"
+    map: { lat: 29.3, lng: -94.8, label: "Galveston, Texas" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "Juneteenth marks freedom news reaching Texas.", correct: true }
+        - { text: "It happened before the Civil War ended.", correct: false }
+        - { text: "Juneteenth celebrates African American freedom and culture.", correct: true }
+    sources:
+      - "https://www.nps.gov/subjects/npscelebrates/juneteenth.htm"
+
+  "07-04":
+    title_kid: "The day America said 'We're independent!'"
+    year: 1776
+    theme: world
+    summary_30s: "On July 4, 1776, the Continental Congress adopted the Declaration of Independence, saying the thirteen colonies were free from British rule."
+    wow_facts:
+      - "John Adams thought July 2 would be the big day."
+      - "Most delegates signed later — not on July 4."
+      - "Fireworks traditions grew from early celebrations."
+    map: { lat: 39.95, lng: -75.17, label: "Philadelphia, Pennsylvania" }
+    people:
+      - { name: "Thomas Jefferson", role: "Main author of the Declaration" }
+    quiz:
+      type: timeline
+      years: [1775, 1776, 1783]
+      labels: ["Revolutionary War begins", "Declaration adopted", "War ends"]
+    sources:
+      - "https://www.archives.gov/founding-docs/declaration"
+
+  "07-20":
+    title_kid: "The day humans walked on the Moon!"
+    year: 1969
+    theme: science
+    summary_30s: "On July 20, 1969, Neil Armstrong and Buzz Aldrin walked on the Moon while Michael Collins orbited above. Armstrong said, 'That's one small step for man, one giant leap for mankind.'"
+    wow_facts:
+      - "About 600 million people watched on TV worldwide."
+      - "They left footprints and a U.S. flag — and brought back Moon rocks."
+      - "NASA's Apollo program used huge Saturn V rockets."
+    map: { lat: 0.68, lng: 23.47, label: "Sea of Tranquility, Moon" }
+    quiz:
+      type: match
+      pairs:
+        - { left: "Neil Armstrong", right: "First on the Moon" }
+        - { left: "Buzz Aldrin", right: "Second on the Moon" }
+        - { left: "Michael Collins", right: "Stayed in orbit" }
+    sources:
+      - "https://www.nasa.gov/mission_pages/apollo/apollo11.html"
+
+  "08-06":
+    title_kid: "The day we learned about the Internet's address book"
+    year: 1991
+    theme: invention
+    summary_30s: "On August 6, 1991, Tim Berners-Lee posted info about the World Wide Web — a system of linked pages that became the Internet we use today."
+    wow_facts:
+      - "He invented it while working in Switzerland."
+      - "The first website explained what the Web was."
+      - "Before the Web, the Internet existed but wasn't easy for everyone."
+    map: { lat: 46.23, lng: 6.05, label: "CERN, Switzerland" }
+    people:
+      - { name: "Tim Berners-Lee", role: "Inventor of the World Wide Web" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "The World Wide Web helps pages link together.", correct: true }
+        - { text: "Tim Berners-Lee invented the Web in the 1990s.", correct: true }
+        - { text: "The Web and the Internet are exactly the same thing.", correct: false }
+    sources:
+      - "https://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html"
+
+  "08-18":
+    title_kid: "The day women won the right to vote!"
+    year: 1920
+    theme: courage
+    summary_30s: "The 19th Amendment was ratified on August 18, 1920, giving many American women the right to vote. Suffragists had marched and protested for decades."
+    wow_facts:
+      - "Susan B. Anthony and many others fought for years."
+      - "Some states had already allowed women to vote before 1920."
+      - "Voting rights for all women wasn't complete — Native and Asian American women faced barriers longer."
+    map: { lat: 36.17, lng: -86.78, label: "Nashville, Tennessee (final state vote)" }
+    quiz:
+      type: order
+      items: ["Suffragists organized for decades", "19th Amendment passed Congress", "Ratified — women could vote nationwide"]
+    sources:
+      - "https://www.archives.gov/milestone-documents/19th-amendment"
+
+  "08-28":
+    title_kid: "The day a dream echoed around the world"
+    year: 1963
+    theme: courage
+    summary_30s: "Martin Luther King Jr. gave his 'I Have a Dream' speech at the March on Washington on August 28, 1963, calling for equality and justice."
+    wow_facts:
+      - "More than 200,000 people gathered at the Lincoln Memorial."
+      - "The march pushed for jobs and freedom for Black Americans."
+      - "The speech is one of the most famous in U.S. history."
+    map: { lat: 38.89, lng: -77.05, label: "Washington, D.C." }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "The speech was given in Washington, D.C.", correct: true }
+        - { text: "It was part of the civil rights movement.", correct: true }
+        - { text: "Only a dozen people attended.", correct: false }
+    sources:
+      - "https://www.nps.gov/mlkm/learn/historyculture/march-on-washington.htm"
+
+  "09-01":
+    title_kid: "The day World War II began in Europe"
+    year: 1939
+    theme: world
+    sensitive: true
+    summary_30s: "Germany invaded Poland on September 1, 1939, starting World War II in Europe. The war lasted six years and changed the entire world."
+    wow_facts:
+      - "Britain and France declared war on Germany two days later."
+      - "The war ended in 1945 with Allied victory."
+      - "We study WWII to understand peace and prevent hatred."
+    map: { lat: 52.23, lng: 21.01, label: "Warsaw, Poland" }
+    quiz:
+      type: timeline
+      years: [1939, 1941, 1945]
+      labels: ["War begins in Europe", "U.S. enters after Pearl Harbor", "War ends"]
+    sources:
+      - "https://www.nationalww2museum.org/war/topics/poland-invasion"
+
+  "09-08":
+    title_kid: "The day a star-shaped flag was born"
+    year: 1814
+    theme: arts
+    summary_30s: "During the War of 1812, Francis Scott Key wrote 'The Star-Spangled Banner' on September 8, 1814, after seeing the American flag still flying over Fort McHenry."
+    wow_facts:
+      - "It became the U.S. national anthem in 1931."
+      - "The flag had 15 stars and 15 stripes then."
+      - "Key watched the battle from a British ship."
+    map: { lat: 39.26, lng: -76.58, label: "Baltimore, Maryland" }
+    quiz:
+      type: match
+      pairs:
+        - { left: "Francis Scott Key", right: "Wrote the anthem" }
+        - { left: "Fort McHenry", right: "Where the flag flew" }
+        - { left: "War of 1812", right: "When it was written" }
+    sources:
+      - "https://www.si.edu/spotlight/star-spangled-banner"
+
+  "10-14":
+    title_kid: "The day we remember indigenous peoples"
+    year: 1492
+    theme: world
+    summary_30s: "Many observe Indigenous Peoples' Day on the second Monday of October (near October 14) to honor Native nations and their histories — instead of only celebrating Columbus."
+    wow_facts:
+      - "Native people lived in the Americas for thousands of years before 1492."
+      - "Hundreds of distinct nations with unique languages and cultures exist."
+      - "Learning Native history helps us respect land and traditions."
+    map: { lat: 39.0, lng: -98.0, label: "United States" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "Indigenous Peoples' Day honors Native cultures.", correct: true }
+        - { text: "No one lived in the Americas before European contact.", correct: false }
+        - { text: "Native nations have rich histories still today.", correct: true }
+    sources:
+      - "https://www.nps.gov/subjects/npscelebrates/indigenous-peoples-day.htm"
+
+  "10-31":
+    title_kid: "The day a church door changed Europe"
+    year: 1517
+    theme: world
+    summary_30s: "On October 31, 1517, Martin Luther reportedly posted his 95 Theses in Germany, challenging church practices and helping start the Protestant Reformation."
+    wow_facts:
+      - "Printing presses spread his ideas quickly."
+      - "The Reformation split Western Christianity."
+      - "It also changed education — more people learned to read."
+    map: { lat: 51.87, lng: 12.64, label: "Wittenberg, Germany" }
+    quiz:
+      type: order
+      items: ["Luther posts his ideas", "Printing spreads them", "Religious and cultural change across Europe"]
+    sources:
+      - "https://www.britannica.com/event/Reformation"
+
+  "11-09":
+    title_kid: "The day a wall came down!"
+    year: 1989
+    theme: courage
+    summary_30s: "On November 9, 1989, East Germany opened the Berlin Wall. Families and friends separated for decades could finally reunite."
+    wow_facts:
+      - "The Wall divided Berlin from 1961 to 1989."
+      - "People chipped off pieces as souvenirs."
+      - "It symbolized the end of the Cold War in Europe."
+    map: { lat: 52.52, lng: 13.41, label: "Berlin, Germany" }
+    quiz:
+      type: timeline
+      years: [1961, 1989, 1990]
+      labels: ["Wall built", "Wall opens", "Germany reunifies"]
+    sources:
+      - "https://www.nps.gov/articles/berlin-wall.htm"
+
+  "11-19":
+    title_kid: "The day a famous speech was short but powerful"
+    year: 1863
+    theme: courage
+    summary_30s: "President Lincoln delivered the Gettysburg Address on November 19, 1863, at a battlefield cemetery. In about two minutes, he said democracy must survive."
+    wow_facts:
+      - "The speech is only about 272 words."
+      - "It begins 'Four score and seven years ago…'"
+      - "It honored soldiers who died at Gettysburg."
+    map: { lat: 39.81, lng: -77.23, label: "Gettysburg, Pennsylvania" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "Lincoln gave the speech at Gettysburg.", correct: true }
+        - { text: "It lasted several hours.", correct: false }
+        - { text: "It talks about government 'of the people, by the people.'", correct: true }
+    sources:
+      - "https://www.nps.gov/gett/learn/historyculture/gettysburg-address.htm"
+
+  "12-01":
+    title_kid: "The day Rosa Parks stayed seated"
+    year: 1955
+    theme: courage
+    summary_30s: "On December 1, 1955, Rosa Parks refused to give up her bus seat in Montgomery, Alabama. Her arrest sparked a bus boycott led by Dr. King."
+    wow_facts:
+      - "The boycott lasted 381 days."
+      - "Supreme Court ruled bus segregation illegal."
+      - "Parks became a symbol of quiet courage."
+    map: { lat: 32.38, lng: -86.3, label: "Montgomery, Alabama" }
+    people:
+      - { name: "Rosa Parks", role: "Civil rights activist" }
+    quiz:
+      type: order
+      items: ["Parks arrested on the bus", "Community boycotts buses", "Segregation on buses ruled illegal"]
+    sources:
+      - "https://www.loc.gov/collections/rosa-parks-papers/articles-and-essays/"
+
+  "12-07":
+    title_kid: "The day that brought America into WWII"
+    year: 1941
+    theme: world
+    sensitive: true
+    summary_30s: "Japan attacked Pearl Harbor, Hawaii, on December 7, 1941. More than 2,400 Americans died. The U.S. entered World War II the next day."
+    wow_facts:
+      - "President Roosevelt called it 'a date which will live in infamy.'"
+      - "The USS Arizona memorial honors those lost."
+      - "The war ended in 1945 after years of fighting worldwide."
+    map: { lat: 21.35, lng: -157.97, label: "Pearl Harbor, Hawaii" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "The attack was on December 7, 1941.", correct: true }
+        - { text: "The U.S. declared war on Japan soon after.", correct: true }
+        - { text: "Pearl Harbor is in California.", correct: false }
+    sources:
+      - "https://www.nps.gov/valr/learn/historyculture/index.htm"
+
+  "12-10":
+    title_kid: "The day the world promised human rights"
+    year: 1948
+    theme: courage
+    summary_30s: "The United Nations adopted the Universal Declaration of Human Rights on December 10, 1948, saying all people deserve dignity, freedom, and equality."
+    wow_facts:
+      - "Eleanor Roosevelt helped lead the effort."
+      - "It has been translated into more than 500 languages."
+      - "Human Rights Day is celebrated every December 10."
+    map: { lat: 40.75, lng: -73.97, label: "United Nations, New York" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "The declaration lists basic rights for all people.", correct: true }
+        - { text: "It was adopted in 1948.", correct: true }
+        - { text: "Only ten countries supported it.", correct: false }
+    sources:
+      - "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+
+  "12-17":
+    title_kid: "The day the Wright brothers flew!"
+    year: 1903
+    theme: invention
+    summary_30s: "Orville and Wilbur Wright made the first powered airplane flights at Kitty Hawk, North Carolina, on December 17, 1903. Orville's first flight lasted 12 seconds."
+    wow_facts:
+      - "They built their own engine and propellers."
+      - "The plane was called the Wright Flyer."
+      - "Today we fly around the world in hours because of them."
+    map: { lat: 36.02, lng: -75.67, label: "Kitty Hawk, North Carolina" }
+    quiz:
+      type: order
+      items: ["Brothers test gliders", "Powered Flyer is ready", "First powered flight — 12 seconds!"]
+    sources:
+      - "https://www.nps.gov/wrbr/learn/historyculture/"
+
+  "12-25":
+    title_kid: "The day a famous truce stopped the fighting"
+    year: 1914
+    theme: courage
+    sensitive: true
+    summary_30s: "During World War I, some soldiers on both sides stopped fighting on Christmas 1914 and met in no-man's-land to sing and exchange gifts — the Christmas Truce."
+    wow_facts:
+      - "It wasn't official — officers ordered fighting to resume."
+      - "Soldiers played soccer in some places."
+      - "It shows even enemies can choose peace for a moment."
+    map: { lat: 50.75, lng: 2.9, label: "Western Front, Belgium/France" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "Some WWI soldiers stopped fighting on Christmas 1914.", correct: true }
+        - { text: "The war ended that day.", correct: false }
+        - { text: "The truce shows soldiers' shared humanity.", correct: true }
+    sources:
+      - "https://www.iwm.org.uk/history/christmas-truce-1914"
+
+  # Fallback when no exact date match (prototype demo)
+  "default":
+    title_kid: "The day explorers reached the South Pole!"
+    year: 1911
+    theme: science
+    summary_30s: "Norwegian explorer Roald Amundsen's team reached the South Pole on December 14, 1911, beating Robert Scott's expedition by about five weeks."
+    wow_facts:
+      - "Amundsen used dogsleds; Scott's team mostly man-hauled."
+      - "Antarctica is the coldest continent on Earth."
+      - "Today, scientists study climate there."
+    map: { lat: -90.0, lng: 0.0, label: "South Pole, Antarctica" }
+    quiz:
+      type: true_false
+      statements:
+        - { text: "Amundsen reached the South Pole in 1911.", correct: true }
+        - { text: "The South Pole is hot year-round.", correct: false }
+        - { text: "Exploration there helped future science.", correct: true }
+    sources:
+      - "https://www.britannica.com/biography/Roald-Amundsen"
