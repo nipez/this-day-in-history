@@ -50,12 +50,71 @@
           </div>
         </article>
 
+        <button type="button" class="btn btn-secondary" id="btn-explore-calendar" style="margin-bottom: 0.75rem">
+          📅 Explore history calendar
+        </button>
+
         <div class="actions">
           <button type="button" class="btn btn-primary" id="btn-start-story">
             Start today’s adventure →
           </button>
           <p style="text-align: center; font-size: 0.85rem; color: var(--ink-soft); margin: 0">
             ~5 minutes · Story + game together
+          </p>
+        </div>
+      </section>
+
+
+      <!-- PAYWALL (wireframe) -->
+      <section id="screen-paywall" class="screen">
+        <header class="top-bar">
+          <button type="button" class="btn btn-ghost" id="btn-paywall-back">← Back</button>
+          <div class="logo"><span>Family Plus</span></div>
+          <div style="width: 48px"></div>
+        </header>
+
+        <div class="paywall-hero">
+          <h2>Unlock a year of adventures together</h2>
+          <p>Daily history stories — without surprise charges or tricky cancel flows.</p>
+        </div>
+
+        <div class="free-note">
+          <strong>Free today includes:</strong> today’s story, game, stamp + last 7 days.
+        </div>
+
+        <div class="calendar-teaser" id="calendar-teaser" aria-hidden="true"></div>
+
+        <article class="plan-card">
+          <span class="plan-badge">Best for families</span>
+          <p class="plan-price">$5.99<span> / month</span></p>
+          <p style="margin: 0.25rem 0 0; font-size: 0.85rem; color: var(--ink-soft)">
+            or $49.99/year · 7-day free trial
+          </p>
+          <ul class="plan-features">
+            <li>Full “this day in history” calendar</li>
+            <li>Offline story packs for trips</li>
+            <li>Up to 4 kid profiles + stamp album</li>
+            <li>Parent corner with sources & filters</li>
+          </ul>
+        </article>
+
+        <div class="trust-row">
+          <span class="trust-chip">Cancel in App Store</span>
+          <span class="trust-chip">No hidden fees</span>
+          <span class="trust-chip">Restore purchases</span>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="btn-start-trial">
+            Start 7-day free trial
+          </button>
+          <button type="button" class="btn btn-secondary" id="btn-continue-free">
+            Continue with free
+          </button>
+          <button type="button" class="btn-text-link" id="btn-restore">Restore purchases</button>
+          <p style="text-align: center; font-size: 0.7rem; color: var(--ink-soft); margin: 0.5rem 0 0">
+            Prototype only — real app uses Apple / Google subscriptions.<br />
+            <a href="#">Terms</a> · <a href="#">Privacy</a>
           </p>
         </div>
       </section>

@@ -57,3 +57,9 @@ Deployed automatically via GitHub Pages on every push to `main`.
 
 **First time on mobile?** See [docs/MOBILE-VIEWING.md](docs/MOBILE-VIEWING.md) (repo must be public for free Pages).
 
+
+## Product & billing
+
+- [PRD](docs/PRD.md) — includes Epictok-style positioning and trust-first monetization
+- [Trust & monetization](docs/TRUST-MONETIZATION.md) — summary
+- Prototype paywall: tap **Explore history calendar** on the home screen

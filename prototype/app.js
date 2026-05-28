@@ -4,6 +4,7 @@
  */
 
 const STORAGE_KEY = "tdih_streak_v1";
+const ENTITLEMENT_KEY = "tdih_entitlement_v1";
 
 const THEME_LABELS = {
   science: "Science & Discovery",
@@ -34,7 +35,72 @@ const screens = {
   story: document.getElementById("screen-story"),
   quiz: document.getElementById("screen-quiz"),
   reward: document.getElementById("screen-reward"),
+  paywall: document.getElementById("screen-paywall"),
 };
+
+
+
+function getEntitlement() {
+  try {
+    return localStorage.getItem(ENTITLEMENT_KEY) || "free";
+  } catch {
+    return "free";
+  }
+}
+
+function setEntitlement(plan) {
+  localStorage.setItem(ENTITLEMENT_KEY, plan);
+  updatePlusUI();
+}
+
+function updatePlusUI() {
+  const isPlus = getEntitlement() === "plus";
+  const btn = document.getElementById("btn-explore-calendar");
+  if (btn) {
+    btn.textContent = isPlus
+      ? "📅 Open full calendar"
+      : "📅 Explore history calendar";
+  }
+}
+
+function renderCalendarTeaser() {
+  const el = document.getElementById("calendar-teaser");
+  if (!el) return;
+  el.innerHTML = "";
+  const today = new Date().getDate();
+  const isPlus = getEntitlement() === "plus";
+  for (let d = 1; d <= 14; d++) {
+    const cell = document.createElement("div");
+    cell.className = "cal-day";
+    cell.textContent = String(d);
+    if (d === today) cell.classList.add("today");
+    if (!isPlus && d !== today) cell.classList.add("locked");
+    el.appendChild(cell);
+  }
+}
+
+function showPaywall() {
+  renderCalendarTeaser();
+  showScreen("paywall");
+}
+
+function simulateTrialStart() {
+  setEntitlement("plus");
+  alert(
+    "Prototype: Family Plus unlocked!\n\nIn the real app, this opens Apple/Google checkout — not a web card form."
+  );
+  showScreen("home");
+}
+
+function simulateRestore() {
+  const had = getEntitlement() === "plus";
+  setEntitlement("plus");
+  alert(
+    had
+      ? "Prototype: Purchases restored (already Plus)."
+      : "Prototype: Restore found Family Plus subscription."
+  );
+}
 
 function showScreen(name) {
   Object.values(screens).forEach((el) => el?.classList.remove("active"));

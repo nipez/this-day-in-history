@@ -563,12 +563,170 @@ body {
   color: var(--gold);
 }
 
+/* Paywall */
+.paywall-hero {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.paywall-hero h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  margin: 0 0 0.35rem;
+  line-height: 1.2;
+}
+
+.paywall-hero p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.plan-card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border: 2px solid var(--teal);
+}
+
+.plan-badge {
+  display: inline-block;
+  background: var(--teal);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.plan-price {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  margin: 0;
+}
+
+.plan-price span {
+  font-size: 1rem;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  text-align: left;
+}
+
+.plan-features li {
+  padding: 0.4rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.plan-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--teal);
+  font-weight: 800;
+}
+
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.trust-chip {
+  background: white;
+  border-radius: 999px;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  box-shadow: 0 2px 8px rgba(44, 36, 22, 0.08);
+}
+
+.free-note {
+  background: var(--parchment);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  margin-bottom: 1rem;
+}
+
+.calendar-teaser {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin: 1rem 0;
+}
+
+.cal-day {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  background: var(--parchment-deep);
+  display: grid;
+  place-items: center;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.cal-day.today {
+  background: var(--teal);
+  color: white;
+}
+
+.cal-day.locked {
+  opacity: 0.45;
+}
+
+.cal-day.locked::after {
+  content: "🔒";
+  font-size: 0.55rem;
+}
+
+.btn-text-link {
+  background: none;
+  border: none;
+  color: var(--teal-dark);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0.5rem;
+  width: 100%;
+}
+
+.plus-badge-home {
+  font-size: 0.75rem;
+  background: linear-gradient(135deg, var(--gold), var(--accent));
+  color: white;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  font-weight: 800;
+  margin-left: 0.35rem;
+  vertical-align: middle;
+}
+
 </style>
   </head>
   <body>
     <div class="proto-banner">
-      Single-file build — enable GitHub Pages or use
-      <a href="https://app.netlify.com/drop">Netlify Drop</a> (zip the <code>prototype</code> folder)
+      Visual prototype — also on
+      <a href="https://nipez.github.io/this-day-in-history/prototype/">GitHub Pages</a>
     </div>
 
     <div class="app">
@@ -602,12 +760,71 @@ body {
           </div>
         </article>
 
+        <button type="button" class="btn btn-secondary" id="btn-explore-calendar" style="margin-bottom: 0.75rem">
+          📅 Explore history calendar
+        </button>
+
         <div class="actions">
           <button type="button" class="btn btn-primary" id="btn-start-story">
             Start today’s adventure →
           </button>
           <p style="text-align: center; font-size: 0.85rem; color: var(--ink-soft); margin: 0">
             ~5 minutes · Story + game together
+          </p>
+        </div>
+      </section>
+
+
+      <!-- PAYWALL (wireframe) -->
+      <section id="screen-paywall" class="screen">
+        <header class="top-bar">
+          <button type="button" class="btn btn-ghost" id="btn-paywall-back">← Back</button>
+          <div class="logo"><span>Family Plus</span></div>
+          <div style="width: 48px"></div>
+        </header>
+
+        <div class="paywall-hero">
+          <h2>Unlock a year of adventures together</h2>
+          <p>Daily history stories — without surprise charges or tricky cancel flows.</p>
+        </div>
+
+        <div class="free-note">
+          <strong>Free today includes:</strong> today’s story, game, stamp + last 7 days.
+        </div>
+
+        <div class="calendar-teaser" id="calendar-teaser" aria-hidden="true"></div>
+
+        <article class="plan-card">
+          <span class="plan-badge">Best for families</span>
+          <p class="plan-price">$5.99<span> / month</span></p>
+          <p style="margin: 0.25rem 0 0; font-size: 0.85rem; color: var(--ink-soft)">
+            or $49.99/year · 7-day free trial
+          </p>
+          <ul class="plan-features">
+            <li>Full “this day in history” calendar</li>
+            <li>Offline story packs for trips</li>
+            <li>Up to 4 kid profiles + stamp album</li>
+            <li>Parent corner with sources & filters</li>
+          </ul>
+        </article>
+
+        <div class="trust-row">
+          <span class="trust-chip">Cancel in App Store</span>
+          <span class="trust-chip">No hidden fees</span>
+          <span class="trust-chip">Restore purchases</span>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="btn-start-trial">
+            Start 7-day free trial
+          </button>
+          <button type="button" class="btn btn-secondary" id="btn-continue-free">
+            Continue with free
+          </button>
+          <button type="button" class="btn-text-link" id="btn-restore">Restore purchases</button>
+          <p style="text-align: center; font-size: 0.7rem; color: var(--ink-soft); margin: 0.5rem 0 0">
+            Prototype only — real app uses Apple / Google subscriptions.<br />
+            <a href="#">Terms</a> · <a href="#">Privacy</a>
           </p>
         </div>
       </section>
@@ -704,6 +921,7 @@ body {
  */
 
 const STORAGE_KEY = "tdih_streak_v1";
+const ENTITLEMENT_KEY = "tdih_entitlement_v1";
 
 const THEME_LABELS = {
   science: "Science & Discovery",
@@ -734,7 +952,72 @@ const screens = {
   story: document.getElementById("screen-story"),
   quiz: document.getElementById("screen-quiz"),
   reward: document.getElementById("screen-reward"),
+  paywall: document.getElementById("screen-paywall"),
 };
+
+
+
+function getEntitlement() {
+  try {
+    return localStorage.getItem(ENTITLEMENT_KEY) || "free";
+  } catch {
+    return "free";
+  }
+}
+
+function setEntitlement(plan) {
+  localStorage.setItem(ENTITLEMENT_KEY, plan);
+  updatePlusUI();
+}
+
+function updatePlusUI() {
+  const isPlus = getEntitlement() === "plus";
+  const btn = document.getElementById("btn-explore-calendar");
+  if (btn) {
+    btn.textContent = isPlus
+      ? "📅 Open full calendar"
+      : "📅 Explore history calendar";
+  }
+}
+
+function renderCalendarTeaser() {
+  const el = document.getElementById("calendar-teaser");
+  if (!el) return;
+  el.innerHTML = "";
+  const today = new Date().getDate();
+  const isPlus = getEntitlement() === "plus";
+  for (let d = 1; d <= 14; d++) {
+    const cell = document.createElement("div");
+    cell.className = "cal-day";
+    cell.textContent = String(d);
+    if (d === today) cell.classList.add("today");
+    if (!isPlus && d !== today) cell.classList.add("locked");
+    el.appendChild(cell);
+  }
+}
+
+function showPaywall() {
+  renderCalendarTeaser();
+  showScreen("paywall");
+}
+
+function simulateTrialStart() {
+  setEntitlement("plus");
+  alert(
+    "Prototype: Family Plus unlocked!\n\nIn the real app, this opens Apple/Google checkout — not a web card form."
+  );
+  showScreen("home");
+}
+
+function simulateRestore() {
+  const had = getEntitlement() === "plus";
+  setEntitlement("plus");
+  alert(
+    had
+      ? "Prototype: Purchases restored (already Plus)."
+      : "Prototype: Restore found Family Plus subscription."
+  );
+}
 
 function showScreen(name) {
   Object.values(screens).forEach((el) => el?.classList.remove("active"));

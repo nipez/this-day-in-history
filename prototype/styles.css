@@ -548,3 +548,161 @@ body {
 .proto-banner a {
   color: var(--gold);
 }
+
+/* Paywall */
+.paywall-hero {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.paywall-hero h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  margin: 0 0 0.35rem;
+  line-height: 1.2;
+}
+
+.paywall-hero p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.plan-card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border: 2px solid var(--teal);
+}
+
+.plan-badge {
+  display: inline-block;
+  background: var(--teal);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.plan-price {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  margin: 0;
+}
+
+.plan-price span {
+  font-size: 1rem;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  text-align: left;
+}
+
+.plan-features li {
+  padding: 0.4rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.plan-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--teal);
+  font-weight: 800;
+}
+
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.trust-chip {
+  background: white;
+  border-radius: 999px;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  box-shadow: 0 2px 8px rgba(44, 36, 22, 0.08);
+}
+
+.free-note {
+  background: var(--parchment);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  margin-bottom: 1rem;
+}
+
+.calendar-teaser {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin: 1rem 0;
+}
+
+.cal-day {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  background: var(--parchment-deep);
+  display: grid;
+  place-items: center;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.cal-day.today {
+  background: var(--teal);
+  color: white;
+}
+
+.cal-day.locked {
+  opacity: 0.45;
+}
+
+.cal-day.locked::after {
+  content: "🔒";
+  font-size: 0.55rem;
+}
+
+.btn-text-link {
+  background: none;
+  border: none;
+  color: var(--teal-dark);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0.5rem;
+  width: 100%;
+}
+
+.plus-badge-home {
+  font-size: 0.75rem;
+  background: linear-gradient(135deg, var(--gold), var(--accent));
+  color: white;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  font-weight: 800;
+  margin-left: 0.35rem;
+  vertical-align: middle;
+}
