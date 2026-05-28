@@ -4,7 +4,7 @@ Full requirements live in [PRD.md](./PRD.md) §5–6 and §9.
 
 ## Principles
 
-1. **Epictok-style hooks, parent-safe business** — dramatic daily stories; no web card traps.
+1. **Compelling daily hooks, parent-safe business** — dramatic daily stories; no web card traps.
 2. **One paid tier** — Family Plus; no surprise premium upsells.
 3. **Apple / Google IAP only** (MVP) — cancel in OS settings; RevenueCat → Supabase entitlements.
 4. **Under-promise in ads** — ship the format you advertise.

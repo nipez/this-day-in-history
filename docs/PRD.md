@@ -12,7 +12,7 @@
 
 A daily 5–10 minute ritual for parents and children (ages 6–12) to learn one curated historical event through story, facts, map context, and a co-play mini-game. Collectible stamps and gentle streaks encourage return without toxic gamification.
 
-**Positioning:** The compelling “did you know?” energy of short-form history apps (e.g. Epictok-style ads), built for **co-play** and **parent trust** — transparent pricing, App Store / Play subscriptions, and no bait-and-switch.
+**Positioning:** The compelling “did you know?” energy of short-form history apps (short-form social ads), built for **co-play** and **parent trust** — transparent pricing, App Store / Play subscriptions, and no bait-and-switch.
 
 ---
 
@@ -48,7 +48,7 @@ See interactive flow: `/prototype/index.html`
 
 ---
 
-## 5. Competitive reference (Epictok-style apps)
+## 5. Competitive reference (short-form history apps)
 
 ### What to adopt
 

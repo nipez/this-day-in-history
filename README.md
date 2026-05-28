@@ -70,6 +70,6 @@ Deployed automatically via GitHub Pages on every push to `main`.
 
 ## Product & billing
 
-- [PRD](docs/PRD.md) — includes Epictok-style positioning and trust-first monetization
+- [PRD](docs/PRD.md) — positioning and trust-first monetization
 - [Trust & monetization](docs/TRUST-MONETIZATION.md) — summary
 - Prototype paywall: tap **Explore history calendar** on the home screen
