@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="This Day in History — family-friendly history for kids and parents" />
+    <title>Time Travel Together — This Day in History</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="proto-banner">
+      Visual prototype — run <code>python3 -m http.server 8080</code> from repo root, then open
+      <a href="http://localhost:8080/prototype/">localhost:8080/prototype/</a>
+    </div>
+
+    <div class="app">
+      <!-- HOME -->
+      <section id="screen-home" class="screen active">
+        <header class="top-bar">
+          <div class="logo">
+            <div class="logo-icon" aria-hidden="true">🦉</div>
+            <span>Time Travel Together</span>
+          </div>
+          <div class="streak-pill" title="Day streak">
+            🔥 <span id="streak-count">0</span> day streak
+          </div>
+        </header>
+
+        <div class="family-bar" aria-label="Family profiles">
+          <div class="avatar parent active" title="Parent">👩</div>
+          <div class="avatar" title="Kid 1">🧒</div>
+          <div class="avatar" title="Kid 2">👧</div>
+        </div>
+
+        <article class="hero-card">
+          <div id="hero-visual" class="hero-visual theme-invention">
+            <span class="hero-date" id="hero-date">Thursday, May 28</span>
+            <span class="hero-year" id="hero-year">1937</span>
+          </div>
+          <div class="hero-body">
+            <h1 class="hero-title" id="hero-title">Loading today’s story…</h1>
+            <p class="hero-tagline" id="hero-tagline"></p>
+            <span class="theme-badge" id="theme-badge">Inventions</span>
+          </div>
+        </article>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="btn-start-story">
+            Start today’s adventure →
+          </button>
+          <p style="text-align: center; font-size: 0.85rem; color: var(--ink-soft); margin: 0">
+            ~5 minutes · Story + game together
+          </p>
+        </div>
+      </section>
+
+      <!-- STORY -->
+      <section id="screen-story" class="screen">
+        <header class="top-bar">
+          <button type="button" class="btn btn-ghost" id="btn-story-back">← Back</button>
+          <div class="logo">
+            <span>Story Time</span>
+          </div>
+          <div style="width: 48px"></div>
+        </header>
+
+        <div class="story-progress" aria-hidden="true">
+          <div class="story-progress-fill" id="story-progress-fill"></div>
+        </div>
+
+        <div class="story-card">
+          <h2>📖 What happened?</h2>
+          <p class="story-text" id="story-summary"></p>
+
+          <div id="facts-panel" class="hidden">
+            <h2 style="margin-top: 1.25rem">✨ Wow facts</h2>
+            <ul class="fact-list" id="fact-list"></ul>
+          </div>
+
+          <div class="map-teaser">
+            <span class="map-pin" aria-hidden="true">📍</span>
+            <span><strong>Where:</strong> <span id="map-label">—</span></span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="btn-story-next">
+            <span id="story-next-label">Next: Wow Facts!</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- QUIZ -->
+      <section id="screen-quiz" class="screen">
+        <header class="top-bar">
+          <div class="logo"><span>Play Together</span></div>
+        </header>
+
+        <p class="quiz-prompt" id="quiz-prompt">Put the events in order!</p>
+        <div id="quiz-container"></div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary hidden" id="quiz-submit">Check our order ✓</button>
+          <button type="button" class="btn btn-secondary" id="btn-skip-quiz">Skip for now</button>
+        </div>
+      </section>
+
+      <!-- REWARD -->
+      <section id="screen-reward" class="screen reward-screen">
+        <h2 class="reward-title" id="reward-title">History High-Five! 🙌</h2>
+        <p style="color: var(--ink-soft); margin: 0">You earned today’s stamp</p>
+
+        <div class="stamp">
+          <span class="stamp-icon" id="stamp-icon">💡</span>
+        </div>
+        <p class="stamp-label" id="stamp-label">Inventions</p>
+
+        <div class="score-row">
+          <div class="score-box">
+            <strong id="team-score">1</strong>
+            <span>Team score</span>
+          </div>
+          <div class="score-box">
+            <strong id="streak-count-reward">—</strong>
+            <span>Day streak</span>
+          </div>
+        </div>
+
+        <div class="reflection">
+          <p>Talk about it</p>
+          <span class="reflection-quote"
+            >“If you could visit that moment in time, what would you want to see first?”</span
+          >
+        </div>
+
+        <div class="actions" style="width: 100%">
+          <button type="button" class="btn btn-primary" id="btn-home-again">See tomorrow’s teaser</button>
+        </div>
+      </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.4.0/dist/js-yaml.min.js"></script>
+    <script src="app.js"></script>
+    <script>
+      document.getElementById("btn-home-again")?.addEventListener("click", () => {
+        const s = document.getElementById("streak-count")?.textContent;
+        const r = document.getElementById("streak-count-reward");
+        if (r && s) r.textContent = s;
+      });
+      const obs = new MutationObserver(() => {
+        const s = document.getElementById("streak-count")?.textContent;
+        const r = document.getElementById("streak-count-reward");
+        if (r && s) r.textContent = s;
+      });
+      obs.observe(document.getElementById("streak-count"), { childList: true });
+    </script>
+  </body>
+</html>
