@@ -88,7 +88,8 @@ function completeDay() {
 
 async function loadEvents() {
   try {
-    const res = await fetch("/content/events.yaml");
+    const yamlUrl = new URL("../content/events.yaml", window.location.href).href;
+    const res = await fetch(yamlUrl);
     if (!res.ok) throw new Error("fetch failed");
     const text = await res.text();
     const parsed = jsyaml.load(text);

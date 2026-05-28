@@ -48,3 +48,10 @@ Events are keyed by `MM-DD`. Example:
 ## Next: full build
 
 Recommended stack: **Next.js PWA** or **Expo**, **Supabase**, **Sanity CMS**, daily push notifications. See PRD for phased milestones.
+
+## Live demo (mobile-friendly)
+
+**https://nipez.github.io/this-day-in-history/prototype/**
+
+Deployed automatically via GitHub Pages on every push to `main`.
+
