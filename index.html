@@ -3,25 +3,196 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Time Travel Together</title>
-    <meta http-equiv="refresh" content="0; url=prototype/" />
-    <link rel="canonical" href="prototype/" />
-    <style>
-      body {
-        font-family: system-ui, sans-serif;
-        display: grid;
-        place-items: center;
-        min-height: 100vh;
-        margin: 0;
-        background: #faf6ee;
-      }
-      a {
-        color: #e85d3a;
-        font-weight: 700;
-      }
-    </style>
+    <meta
+      name="description"
+      content="Time Travel Together — daily history adventures for parents and kids. 5 minutes a day. Cancel anytime in the App Store."
+    />
+    <title>Time Travel Together — History kids actually remember</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="marketing/styles.css" />
   </head>
   <body>
-    <p>Opening <a href="prototype/">Time Travel Together</a>…</p>
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="logo" href="#">
+          <span class="logo-mark" aria-hidden="true">🦉</span>
+          Time Travel Together
+        </a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+        <nav class="nav-links" id="nav-links">
+          <a href="#how">How it works</a>
+          <a href="#trust">Why parents trust us</a>
+          <a href="#pricing">Pricing</a>
+          <a href="prototype/" class="btn btn-primary">Try the prototype</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="hero-badge">For parents & kids · ages 6–12</span>
+          <h1>What happened on this day? Let’s find out together.</h1>
+          <p class="hero-lead">
+            One bite-sized history adventure every day — story, wow facts, and a mini-game you play
+            as a team. The fun of those history apps in your feed, built for families who want easy
+            cancel and no surprise charges.
+          </p>
+          <div class="hero-ctas">
+            <a href="prototype/" class="btn btn-primary">Try live prototype →</a>
+            <a href="#how" class="btn btn-secondary">See how it works</a>
+          </div>
+          <p class="hero-trust">
+            <strong>Free tier:</strong> today’s story + game + stamp ·
+            <strong>Plus:</strong> full calendar & offline packs · Cancel in App Store
+          </p>
+        </div>
+        <div class="phone-wrap">
+          <div class="phone" aria-label="App preview">
+            <div class="phone-screen">
+              <iframe
+                src="prototype/index.html"
+                title="Time Travel Together app prototype"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how">
+        <div class="section-inner">
+          <p class="section-label">How it works</p>
+          <h2 class="section-title">Five minutes. One story. One stamp.</h2>
+          <p class="section-lead">
+            A daily ritual — not endless scrolling. Parents and kids finish together before the day
+            gets away from you.
+          </p>
+          <div class="steps">
+            <article class="step-card">
+              <div class="step-num">1</div>
+              <h3>Today’s card</h3>
+              <p>
+                A kid-friendly headline and one hero event — Golden Gate, Moon landing, civil rights
+                milestones, and more.
+              </p>
+            </article>
+            <article class="step-card">
+              <div class="step-num">2</div>
+              <h3>Story time</h3>
+              <p>
+                Read or listen together, tap to reveal wow facts, and see where it happened on the
+                map.
+              </p>
+            </article>
+            <article class="step-card">
+              <div class="step-num">3</div>
+              <h3>Play & collect</h3>
+              <p>
+                A quick quiz built for co-play, then a history stamp for the album. Gentle streaks,
+                no guilt trips.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="trust" class="compare">
+        <div class="section-inner">
+          <p class="section-label">Built for trust</p>
+          <h2 class="section-title">Epictok energy. Parent-safe business.</h2>
+          <p class="section-lead">
+            Short-form history apps hook you with great ads — but reviews often mention surprise
+            bills and impossible cancel flows. We designed the opposite.
+          </p>
+          <div class="compare-grid">
+            <div class="compare-col bad">
+              <h3>What families complain about</h3>
+              <ul>
+                <li>Web checkout outside the App Store</li>
+                <li>Hidden “premium” upsells after paying</li>
+                <li>Ads show video; app is only audio</li>
+                <li>Cancel requires email bots</li>
+              </ul>
+            </div>
+            <div class="compare-col good">
+              <h3>Time Travel Together</h3>
+              <ul>
+                <li>Subscriptions via Apple & Google only</li>
+                <li>One clear plan: Family Plus</li>
+                <li>Deliver the format we advertise</li>
+                <li>Cancel in Settings → Subscriptions</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <div class="section-inner">
+          <p class="section-label">Pricing</p>
+          <h2 class="section-title">Start free. Upgrade when you’re ready.</h2>
+          <p class="section-lead">Transparent pricing on the paywall before you pay — no tricks.</p>
+          <div class="pricing-cards">
+            <article class="price-card">
+              <h3>Free</h3>
+              <p class="price-amount">$0</p>
+              <ul>
+                <li>Today’s story, game & stamp</li>
+                <li>Last 7 days browse</li>
+                <li>Co-play quiz with family</li>
+              </ul>
+            </article>
+            <article class="price-card featured">
+              <h3>Family Plus</h3>
+              <p class="price-amount">$5.99<span>/mo</span></p>
+              <ul>
+                <li>Full year calendar of events</li>
+                <li>Offline packs for trips</li>
+                <li>4 kid profiles + stamp album</li>
+                <li>Parent sources & sensitivity filters</li>
+                <li>7-day free trial via App Store</li>
+              </ul>
+            </article>
+          </div>
+          <p style="margin-top: 1.5rem; font-size: 0.9rem; color: var(--ink-soft)">
+            <a href="prototype/">Open prototype</a> and tap <strong>Explore history calendar</strong>
+            to preview the paywall wireframe.
+          </p>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="section-inner">
+          <h2>Ready to time-travel with your kids?</h2>
+          <p>
+            The interactive prototype is live in your browser — no install. Real app coming to iOS
+            & Android with Supabase sync and App Store billing.
+          </p>
+          <a href="prototype/" class="btn btn-primary">Launch prototype →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        <strong>Time Travel Together</strong> · This Day in History for families<br />
+        <a href="prototype/">Prototype</a> ·
+        <a href="docs/PRD.md">Product docs</a> ·
+        <a href="https://github.com/nipez/this-day-in-history">GitHub</a>
+      </p>
+      <p style="margin-top: 0.75rem">© 2026 · Not affiliated with Epictok or similar services.</p>
+    </footer>
+
+    <script>
+      document.getElementById("nav-toggle")?.addEventListener("click", () => {
+        document.getElementById("nav-links")?.classList.toggle("open");
+      });
+    </script>
   </body>
 </html>

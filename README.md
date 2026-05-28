@@ -1,5 +1,15 @@
 # This Day in History
 
+## See it now
+
+| Experience | Path |
+|------------|------|
+| **Marketing site** | [/](index.html) — one-pager for parents |
+| **App prototype** | [/prototype/](prototype/) — full daily flow + paywall |
+| **Next steps** | [docs/NEXT-STEPS.md](docs/NEXT-STEPS.md) |
+
+GitHub Pages (when enabled): `https://nipez.github.io/this-day-in-history/`
+
 **Time Travel Together** — a family-friendly “today in history” app for parents and kids (ages 6–12). One curated event per day: story, wow facts, mini-game, and collectible stamps.
 
 ## What's in this repo
