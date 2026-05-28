@@ -1,0 +1,2066 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="This Day in History — family-friendly history for kids and parents" />
+    <title>Time Travel Together — This Day in History</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+:root {
+  --ink: #2c2416;
+  --ink-soft: #5c5347;
+  --parchment: #faf6ee;
+  --parchment-deep: #f0e6d4;
+  --accent: #e85d3a;
+  --accent-dark: #c94a2b;
+  --teal: #2a9d8f;
+  --teal-dark: #1f7a6f;
+  --gold: #f4a261;
+  --stamp-science: #457b9d;
+  --stamp-courage: #e76f51;
+  --stamp-invention: #f4a261;
+  --stamp-world: #2a9d8f;
+  --stamp-arts: #9b5de5;
+  --shadow: 0 8px 32px rgba(44, 36, 22, 0.12);
+  --radius: 20px;
+  --font-display: "Fredoka", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 120% 80% at 50% -20%, #fff8e8 0%, transparent 55%),
+    linear-gradient(180deg, var(--parchment) 0%, var(--parchment-deep) 100%);
+}
+
+.app {
+  max-width: 440px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  padding: 1rem 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Screens */
+.screen {
+  display: none;
+  flex-direction: column;
+  flex: 1;
+  animation: fadeIn 0.35s ease;
+}
+
+.screen.active {
+  display: flex;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.logo-icon {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, var(--gold), var(--accent));
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+}
+
+.streak-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: white;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  box-shadow: var(--shadow);
+}
+
+.streak-pill span {
+  color: var(--accent);
+}
+
+/* Hero card */
+.hero-card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.hero-visual {
+  height: 160px;
+  background: linear-gradient(145deg, var(--teal) 0%, #264653 100%);
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem;
+}
+
+.hero-visual.theme-courage {
+  background: linear-gradient(145deg, #e76f51, #9d0208);
+}
+
+.hero-visual.theme-invention {
+  background: linear-gradient(145deg, #f4a261, #e76f51);
+}
+
+.hero-visual.theme-science {
+  background: linear-gradient(145deg, #457b9d, #1d3557);
+}
+
+.hero-visual.theme-world {
+  background: linear-gradient(145deg, #2a9d8f, #264653);
+}
+
+.hero-visual.theme-arts {
+  background: linear-gradient(145deg, #9b5de5, #5a189a);
+}
+
+.hero-date {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.hero-year {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-weight: 800;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.hero-body {
+  padding: 1.25rem;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+}
+
+.hero-tagline {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.theme-badge {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--parchment-deep);
+  color: var(--ink-soft);
+}
+
+/* Family bar */
+.family-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: var(--shadow);
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  background: var(--parchment-deep);
+}
+
+.avatar.active {
+  border-color: var(--teal);
+  transform: scale(1.08);
+}
+
+.avatar.parent {
+  background: #e9c46a;
+}
+
+/* Buttons */
+.btn {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 14px;
+  padding: 0.9rem 1.25rem;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: linear-gradient(180deg, var(--accent), var(--accent-dark));
+  color: white;
+  box-shadow: 0 4px 0 var(--accent-dark);
+  width: 100%;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-secondary {
+  background: white;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  width: 100%;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-soft);
+  padding: 0.5rem;
+  width: auto;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-top: auto;
+}
+
+/* Story screen */
+.story-progress {
+  height: 6px;
+  background: rgba(44, 36, 22, 0.1);
+  border-radius: 999px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.story-progress-fill {
+  height: 100%;
+  background: var(--teal);
+  border-radius: 999px;
+  transition: width 0.3s;
+  width: 33%;
+}
+
+.story-card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+  flex: 1;
+  margin-bottom: 1rem;
+}
+
+.story-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  margin: 0 0 0.75rem;
+}
+
+.story-text {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.fact-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.fact-item {
+  margin-bottom: 0.5rem;
+}
+
+.fact-btn {
+  width: 100%;
+  text-align: left;
+  background: var(--parchment);
+  border: 2px dashed var(--parchment-deep);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  cursor: pointer;
+  color: var(--ink-soft);
+}
+
+.fact-btn.revealed {
+  border-style: solid;
+  border-color: var(--teal);
+  background: #e8f6f4;
+  color: var(--ink);
+}
+
+.map-teaser {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: var(--parchment);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.map-pin {
+  font-size: 1.5rem;
+}
+
+/* Quiz */
+.quiz-prompt {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin: 0 0 1rem;
+  text-align: center;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.quiz-option {
+  background: white;
+  border: 2px solid var(--parchment-deep);
+  border-radius: 14px;
+  padding: 1rem;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.quiz-option:hover {
+  border-color: var(--teal);
+}
+
+.quiz-option.correct {
+  border-color: var(--teal);
+  background: #e8f6f4;
+}
+
+.quiz-option.wrong {
+  border-color: var(--accent);
+  background: #fdeee9;
+}
+
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.order-item {
+  background: white;
+  border: 2px solid var(--parchment-deep);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: grab;
+  user-select: none;
+}
+
+.order-item .num {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--parchment-deep);
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+
+.order-item.dragging {
+  opacity: 0.5;
+}
+
+/* Reward */
+.reward-screen {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.stamp {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px dashed var(--gold);
+  background: white;
+  display: grid;
+  place-items: center;
+  margin: 1.5rem auto;
+  box-shadow: var(--shadow);
+  animation: stampPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes stampPop {
+  0% {
+    transform: scale(0) rotate(-20deg);
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+
+.stamp-icon {
+  font-size: 3rem;
+}
+
+.stamp-label {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+}
+
+.reward-title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  margin: 0 0 0.5rem;
+}
+
+.reflection {
+  background: white;
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin: 1rem 0;
+  text-align: left;
+  box-shadow: var(--shadow);
+}
+
+.reflection p {
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.reflection-quote {
+  font-style: italic;
+  font-size: 1.05rem;
+}
+
+.score-row {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1rem 0;
+}
+
+.score-box {
+  text-align: center;
+}
+
+.score-box strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--teal);
+}
+
+.score-box span {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+.back-link {
+  margin-top: 1rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Prototype banner */
+.proto-banner {
+  background: #264653;
+  color: white;
+  font-size: 0.75rem;
+  text-align: center;
+  padding: 0.35rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.proto-banner a {
+  color: var(--gold);
+}
+
+</style>
+  </head>
+  <body>
+    <div class="proto-banner">
+      Single-file build — enable GitHub Pages or use
+      <a href="https://app.netlify.com/drop">Netlify Drop</a> (zip the <code>prototype</code> folder)
+    </div>
+
+    <div class="app">
+      <!-- HOME -->
+      <section id="screen-home" class="screen active">
+        <header class="top-bar">
+          <div class="logo">
+            <div class="logo-icon" aria-hidden="true">🦉</div>
+            <span>Time Travel Together</span>
+          </div>
+          <div class="streak-pill" title="Day streak">
+            🔥 <span id="streak-count">0</span> day streak
+          </div>
+        </header>
+
+        <div class="family-bar" aria-label="Family profiles">
+          <div class="avatar parent active" title="Parent">👩</div>
+          <div class="avatar" title="Kid 1">🧒</div>
+          <div class="avatar" title="Kid 2">👧</div>
+        </div>
+
+        <article class="hero-card">
+          <div id="hero-visual" class="hero-visual theme-invention">
+            <span class="hero-date" id="hero-date">Thursday, May 28</span>
+            <span class="hero-year" id="hero-year">1937</span>
+          </div>
+          <div class="hero-body">
+            <h1 class="hero-title" id="hero-title">Loading today’s story…</h1>
+            <p class="hero-tagline" id="hero-tagline"></p>
+            <span class="theme-badge" id="theme-badge">Inventions</span>
+          </div>
+        </article>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="btn-start-story">
+            Start today’s adventure →
+          </button>
+          <p style="text-align: center; font-size: 0.85rem; color: var(--ink-soft); margin: 0">
+            ~5 minutes · Story + game together
+          </p>
+        </div>
+      </section>
+
+      <!-- STORY -->
+      <section id="screen-story" class="screen">
+        <header class="top-bar">
+          <button type="button" class="btn btn-ghost" id="btn-story-back">← Back</button>
+          <div class="logo">
+            <span>Story Time</span>
+          </div>
+          <div style="width: 48px"></div>
+        </header>
+
+        <div class="story-progress" aria-hidden="true">
+          <div class="story-progress-fill" id="story-progress-fill"></div>
+        </div>
+
+        <div class="story-card">
+          <h2>📖 What happened?</h2>
+          <p class="story-text" id="story-summary"></p>
+
+          <div id="facts-panel" class="hidden">
+            <h2 style="margin-top: 1.25rem">✨ Wow facts</h2>
+            <ul class="fact-list" id="fact-list"></ul>
+          </div>
+
+          <div class="map-teaser">
+            <span class="map-pin" aria-hidden="true">📍</span>
+            <span><strong>Where:</strong> <span id="map-label">—</span></span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="btn-story-next">
+            <span id="story-next-label">Next: Wow Facts!</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- QUIZ -->
+      <section id="screen-quiz" class="screen">
+        <header class="top-bar">
+          <div class="logo"><span>Play Together</span></div>
+        </header>
+
+        <p class="quiz-prompt" id="quiz-prompt">Put the events in order!</p>
+        <div id="quiz-container"></div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary hidden" id="quiz-submit">Check our order ✓</button>
+          <button type="button" class="btn btn-secondary" id="btn-skip-quiz">Skip for now</button>
+        </div>
+      </section>
+
+      <!-- REWARD -->
+      <section id="screen-reward" class="screen reward-screen">
+        <h2 class="reward-title" id="reward-title">History High-Five! 🙌</h2>
+        <p style="color: var(--ink-soft); margin: 0">You earned today’s stamp</p>
+
+        <div class="stamp">
+          <span class="stamp-icon" id="stamp-icon">💡</span>
+        </div>
+        <p class="stamp-label" id="stamp-label">Inventions</p>
+
+        <div class="score-row">
+          <div class="score-box">
+            <strong id="team-score">1</strong>
+            <span>Team score</span>
+          </div>
+          <div class="score-box">
+            <strong id="streak-count-reward">—</strong>
+            <span>Day streak</span>
+          </div>
+        </div>
+
+        <div class="reflection">
+          <p>Talk about it</p>
+          <span class="reflection-quote"
+            >“If you could visit that moment in time, what would you want to see first?”</span
+          >
+        </div>
+
+        <div class="actions" style="width: 100%">
+          <button type="button" class="btn btn-primary" id="btn-home-again">See tomorrow’s teaser</button>
+        </div>
+      </section>
+    </div>
+
+    <script>
+/**
+ * This Day in History — visual prototype
+ * Loads content from /content/events.yaml when served over HTTP.
+ */
+
+const STORAGE_KEY = "tdih_streak_v1";
+
+const THEME_LABELS = {
+  science: "Science & Discovery",
+  courage: "Courage & Rights",
+  invention: "Inventions",
+  world: "World Events",
+  arts: "Arts & Culture",
+};
+
+const THEME_ICONS = {
+  science: "🔭",
+  courage: "✊",
+  invention: "💡",
+  world: "🌍",
+  arts: "🎨",
+};
+
+let events = {};
+let currentEvent = null;
+let storyStep = 0;
+let quizScore = 0;
+let quizAnswered = 0;
+let quizTotal = 0;
+let orderItems = [];
+
+const screens = {
+  home: document.getElementById("screen-home"),
+  story: document.getElementById("screen-story"),
+  quiz: document.getElementById("screen-quiz"),
+  reward: document.getElementById("screen-reward"),
+};
+
+function showScreen(name) {
+  Object.values(screens).forEach((el) => el?.classList.remove("active"));
+  screens[name]?.classList.add("active");
+}
+
+function formatDate(d) {
+  return d.toLocaleDateString("en-US", {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+  });
+}
+
+function dateKey(d) {
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${m}-${day}`;
+}
+
+function getStreak() {
+  try {
+    return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+  } catch {
+    return {};
+  }
+}
+
+function saveStreak(data) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+}
+
+function updateStreakUI() {
+  const { count = 0 } = getStreak();
+  const el = document.getElementById("streak-count");
+  if (el) el.textContent = String(count);
+}
+
+function completeDay() {
+  const today = dateKey(new Date());
+  const data = getStreak();
+  if (data.lastDate === today) return;
+  const yesterday = new Date();
+  yesterday.setDate(yesterday.getDate() - 1);
+  const yKey = dateKey(yesterday);
+  data.count = data.lastDate === yKey ? (data.count || 0) + 1 : 1;
+  data.lastDate = today;
+  saveStreak(data);
+  updateStreakUI();
+}
+
+async function loadEvents() {
+  events = EMBEDDED_EVENTS;
+  return true;
+}
+
+function pickTodayEvent() {
+  const key = dateKey(new Date());
+  return events[key] || events.default;
+}
+
+function renderHome() {
+  const ev = currentEvent;
+  const today = new Date();
+
+  document.getElementById("hero-date").textContent = formatDate(today);
+  document.getElementById("hero-year").textContent = String(ev.year);
+  document.getElementById("hero-title").textContent = ev.title_kid;
+  document.getElementById("hero-tagline").textContent = ev.summary_30s.slice(0, 90) + "…";
+
+  const visual = document.getElementById("hero-visual");
+  visual.className = "hero-visual theme-" + (ev.theme || "world");
+
+  const badge = document.getElementById("theme-badge");
+  badge.textContent = THEME_LABELS[ev.theme] || ev.theme;
+}
+
+function renderStory() {
+  storyStep = 0;
+  const ev = currentEvent;
+  document.getElementById("story-summary").textContent = ev.summary_30s;
+  document.getElementById("map-label").textContent = ev.map?.label || "Somewhere in history";
+
+  const factsEl = document.getElementById("fact-list");
+  factsEl.innerHTML = "";
+  (ev.wow_facts || []).forEach((fact, i) => {
+    const li = document.createElement("li");
+    li.className = "fact-item";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "fact-btn";
+    btn.textContent = `✨ Tap for Wow Fact #${i + 1}`;
+    btn.addEventListener("click", () => {
+      btn.textContent = fact;
+      btn.classList.add("revealed");
+      updateStoryProgress();
+    });
+    li.appendChild(btn);
+    factsEl.appendChild(li);
+  });
+
+  document.getElementById("facts-panel").classList.add("hidden");
+  document.getElementById("story-next-label").textContent = "Next: Wow Facts!";
+  updateStoryProgress();
+}
+
+function updateStoryProgress() {
+  const fill = document.getElementById("story-progress-fill");
+  const pct = storyStep === 0 ? 33 : storyStep === 1 ? 66 : 100;
+  fill.style.width = pct + "%";
+}
+
+function onStoryNext() {
+  if (storyStep === 0) {
+    storyStep = 1;
+    document.getElementById("facts-panel").classList.remove("hidden");
+    document.getElementById("story-next-label").textContent = "Ready to Play!";
+    updateStoryProgress();
+    return;
+  }
+  showScreen("quiz");
+  renderQuiz();
+}
+
+function renderQuiz() {
+  const ev = currentEvent;
+  const quiz = ev.quiz;
+  const container = document.getElementById("quiz-container");
+  container.innerHTML = "";
+  quizScore = 0;
+  quizAnswered = 0;
+  quizTotal = 0;
+
+  document.getElementById("quiz-submit").classList.add("hidden");
+
+  if (quiz.type === "true_false") {
+    quizTotal = quiz.statements.length;
+    document.getElementById("quiz-prompt").textContent = "True or tricky? Tap each statement.";
+    const opts = document.createElement("div");
+    opts.className = "quiz-options";
+    quiz.statements.forEach((st, idx) => {
+      const row = document.createElement("div");
+      row.style.display = "flex";
+      row.style.gap = "0.5rem";
+      row.style.marginBottom = "0.5rem";
+
+      ["True", "False"].forEach((label) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "quiz-option";
+        btn.style.flex = "1";
+        btn.textContent = label;
+        const userSaysTrue = label === "True";
+        btn.addEventListener("click", () => {
+          if (btn.disabled) return;
+          row.querySelectorAll("button").forEach((b) => (b.disabled = true));
+          const correct =
+            (st.correct && userSaysTrue) || (!st.correct && !userSaysTrue);
+          btn.classList.add(correct ? "correct" : "wrong");
+          if (correct) quizScore++;
+          quizAnswered++;
+          checkQuizDone();
+        });
+        row.appendChild(btn);
+      });
+
+      const q = document.createElement("p");
+      q.style.margin = "0 0 0.35rem";
+      q.style.fontWeight = "700";
+      q.textContent = st.text;
+      const wrap = document.createElement("div");
+      wrap.style.marginBottom = "1rem";
+      wrap.appendChild(q);
+      wrap.appendChild(row);
+      opts.appendChild(wrap);
+    });
+    container.appendChild(opts);
+  } else if (quiz.type === "order") {
+    document.getElementById("quiz-prompt").textContent = "Put these in order (drag or tap arrows)";
+    orderItems = [...quiz.items].sort(() => Math.random() - 0.5);
+    renderOrderList(container);
+    document.getElementById("quiz-submit").classList.remove("hidden");
+  } else if (quiz.type === "timeline") {
+    document.getElementById("quiz-prompt").textContent = "Which happened first?";
+    const opts = document.createElement("div");
+    opts.className = "quiz-options";
+    const correctYear = Math.min(...quiz.years);
+    quiz.labels.forEach((label, i) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "quiz-option";
+      btn.textContent = `${quiz.years[i]} — ${label}`;
+      btn.addEventListener("click", () => {
+        opts.querySelectorAll("button").forEach((b) => (b.disabled = true));
+        const ok = quiz.years[i] === correctYear;
+        btn.classList.add(ok ? "correct" : "wrong");
+        if (ok) quizScore = 1;
+        setTimeout(finishQuiz, 600);
+      });
+      opts.appendChild(btn);
+    });
+    container.appendChild(opts);
+  } else if (quiz.type === "match") {
+    document.getElementById("quiz-prompt").textContent = "Match the person to their role!";
+    const opts = document.createElement("div");
+    opts.className = "quiz-options";
+    quiz.pairs.forEach((pair) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "quiz-option";
+      btn.textContent = `${pair.left} → ${pair.right}`;
+      btn.addEventListener("click", () => {
+        btn.classList.add("correct");
+        quizScore++;
+        if (quizScore >= quiz.pairs.length) setTimeout(finishQuiz, 400);
+      });
+      opts.appendChild(btn);
+    });
+    container.appendChild(opts);
+  }
+}
+
+function renderOrderList(container) {
+  container.innerHTML = "";
+  const list = document.createElement("div");
+  list.className = "order-list";
+  list.id = "order-list";
+
+  orderItems.forEach((text, i) => {
+    const item = document.createElement("div");
+    item.className = "order-item";
+    item.draggable = true;
+    item.dataset.text = text;
+    item.innerHTML = `<span class="num">${i + 1}</span><span>${text}</span>`;
+
+    item.addEventListener("dragstart", () => item.classList.add("dragging"));
+    item.addEventListener("dragend", () => item.classList.remove("dragging"));
+    item.addEventListener("dragover", (e) => e.preventDefault());
+    item.addEventListener("drop", (e) => {
+      e.preventDefault();
+      const dragging = list.querySelector(".dragging");
+      if (dragging && dragging !== item) {
+        const items = [...list.children];
+        const from = items.indexOf(dragging);
+        const to = items.indexOf(item);
+        if (from < to) item.after(dragging);
+        else item.before(dragging);
+        renumberOrder(list);
+      }
+    });
+
+    list.appendChild(item);
+  });
+
+  container.appendChild(list);
+  renumberOrder(list);
+}
+
+function renumberOrder(list) {
+  [...list.children].forEach((el, i) => {
+    el.querySelector(".num").textContent = String(i + 1);
+  });
+  orderItems = [...list.children].map((el) => el.dataset.text);
+}
+
+function checkQuizDone() {
+  if (quizAnswered >= quizTotal && quizTotal > 0) setTimeout(finishQuiz, 500);
+}
+
+function submitOrderQuiz() {
+  const correct = currentEvent.quiz.items;
+  const ok = orderItems.every((t, i) => t === correct[i]);
+  quizScore = ok ? 1 : 0;
+  finishQuiz();
+}
+
+function finishQuiz() {
+  completeDay();
+  const ev = currentEvent;
+  document.getElementById("reward-title").textContent =
+    quizScore > 0 ? "History High-Five! 🙌" : "Great effort, explorers!";
+  document.getElementById("stamp-icon").textContent = THEME_ICONS[ev.theme] || "📜";
+  document.getElementById("stamp-label").textContent = THEME_LABELS[ev.theme] || "History";
+  document.getElementById("team-score").textContent = String(quizScore);
+  showScreen("reward");
+}
+
+const EMBEDDED_EVENTS = {
+  "01-01": {
+    "title_kid": "The day the world got a fresh start!",
+    "year": 1863,
+    "theme": "courage",
+    "summary_30s": "On New Year's Day, President Lincoln said the Emancipation Proclamation would free enslaved people in rebel states. It was a huge step toward freedom for millions.",
+    "wow_facts": [
+      "It didn't free everyone overnight \u2014 but it changed the direction of the country.",
+      "Enslaved people in Texas weren't told until June 1865 \u2014 that's why Juneteenth matters.",
+      "Lincoln called it 'an act of justice.'"
+    ],
+    "map": {
+      "lat": 38.9,
+      "lng": -77.0,
+      "label": "Washington, D.C."
+    },
+    "people": [
+      {
+        "name": "Abraham Lincoln",
+        "role": "U.S. President"
+      }
+    ],
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "The Emancipation Proclamation took effect on January 1, 1863.",
+          "correct": true
+        },
+        {
+          "text": "It instantly ended slavery in every U.S. state that same day.",
+          "correct": false
+        },
+        {
+          "text": "The proclamation applied to states fighting against the Union.",
+          "correct": true
+        }
+      ]
+    },
+    "sources": [
+      "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation"
+    ]
+  },
+  "01-15": {
+    "title_kid": "The day a brave pilot landed on water!",
+    "year": 2009,
+    "theme": "courage",
+    "summary_30s": "Captain Chesley 'Sully' Sullenberger landed US Airways Flight 1549 on the Hudson River in New York after birds struck both engines. Everyone on board survived.",
+    "wow_facts": [
+      "He had only about 3 minutes to decide what to do.",
+      "All 155 people survived \u2014 that's why people call it the 'Miracle on the Hudson.'",
+      "Rescue boats and ferries reached the plane in minutes."
+    ],
+    "map": {
+      "lat": 40.75,
+      "lng": -74.0,
+      "label": "Hudson River, New York"
+    },
+    "quiz": {
+      "type": "order",
+      "items": [
+        "Birds hit the engines",
+        "Pilot chose the river",
+        "Everyone evacuated safely"
+      ]
+    },
+    "sources": [
+      "https://www.ntsb.gov/investigations/Pages/DCA09MA018.aspx"
+    ]
+  },
+  "01-27": {
+    "title_kid": "The day we remember the Holocaust",
+    "year": 1945,
+    "theme": "courage",
+    "sensitive": true,
+    "summary_30s": "On January 27, 1945, Soviet soldiers liberated Auschwitz, a Nazi concentration camp. Today we remember victims and promise to stand against hatred.",
+    "wow_facts": [
+      "International Holocaust Remembrance Day is January 27.",
+      "Millions of Jewish people and others were murdered \u2014 we honor their memory.",
+      "Museums and survivors help us learn so it never happens again."
+    ],
+    "map": {
+      "lat": 50.03,
+      "lng": 19.2,
+      "label": "O\u015bwi\u0119cim, Poland"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "January 27 marks the liberation of Auschwitz.",
+          "correct": true
+        },
+        {
+          "text": "Remembering history helps us fight prejudice today.",
+          "correct": true
+        },
+        {
+          "text": "The Holocaust was a small, local conflict.",
+          "correct": false
+        }
+      ]
+    },
+    "sources": [
+      "https://www.un.org/en/holocaustremembrance"
+    ]
+  },
+  "02-04": {
+    "title_kid": "The day music brought people together",
+    "year": 2004,
+    "theme": "arts",
+    "summary_30s": "Facebook launched on February 4, 2004, from a college dorm. It changed how billions of people connect \u2014 for better and worse!",
+    "wow_facts": [
+      "It started as 'Thefacebook' at Harvard.",
+      "Mark Zuckerberg was 19 when it launched.",
+      "Today, social media shapes how families and friends stay in touch."
+    ],
+    "map": {
+      "lat": 42.37,
+      "lng": -71.12,
+      "label": "Cambridge, Massachusetts"
+    },
+    "quiz": {
+      "type": "timeline",
+      "years": [
+        2002,
+        2004,
+        2010
+      ],
+      "labels": [
+        "Before launch",
+        "Facebook opens",
+        "Billions of users"
+      ]
+    },
+    "sources": [
+      "https://www.history.com/this-day-in-history/facebook-launches"
+    ]
+  },
+  "02-11": {
+    "title_kid": "The day a great inventor was born",
+    "year": 1847,
+    "theme": "invention",
+    "summary_30s": "Thomas Edison was born on February 11, 1847. He held over 1,000 patents, including the practical light bulb and the phonograph.",
+    "wow_facts": [
+      "His lab in Menlo Park, New Jersey, was called an 'invention factory.'",
+      "He said genius is '1% inspiration and 99% perspiration.'",
+      "He also helped create motion pictures."
+    ],
+    "map": {
+      "lat": 40.57,
+      "lng": -74.36,
+      "label": "Menlo Park, New Jersey"
+    },
+    "quiz": {
+      "type": "match",
+      "pairs": [
+        {
+          "left": "Light bulb",
+          "right": "Bright nights at home"
+        },
+        {
+          "left": "Phonograph",
+          "right": "First sound recordings"
+        },
+        {
+          "left": "Motion pictures",
+          "right": "Movies begin"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.loc.gov/collections/edison-motion-pictures-and-sound-recordings/articles-and-essays/edison-biography/"
+    ]
+  },
+  "03-14": {
+    "title_kid": "The day we celebrate circles!",
+    "year": 1988,
+    "theme": "science",
+    "summary_30s": "Pi Day is March 14 (3.14\u2026) \u2014 the ratio of a circle's circumference to its diameter. Physicist Larry Shaw started Pi Day celebrations at a science museum in 1988.",
+    "wow_facts": [
+      "Pi goes on forever without repeating.",
+      "Einstein's birthday is also March 14!",
+      "People celebrate with pie \u2014 because it sounds like 'pi'!"
+    ],
+    "map": {
+      "lat": 37.77,
+      "lng": -122.42,
+      "label": "San Francisco Exploratorium"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "Pi is approximately 3.14.",
+          "correct": true
+        },
+        {
+          "text": "Pi is the same for every circle size.",
+          "correct": true
+        },
+        {
+          "text": "Pi equals exactly 3.",
+          "correct": false
+        }
+      ]
+    },
+    "sources": [
+      "https://www.piday.org/"
+    ]
+  },
+  "03-25": {
+    "title_kid": "The day a famous march began",
+    "year": 1965,
+    "theme": "courage",
+    "summary_30s": "On March 25, 1965, Dr. Martin Luther King Jr. led thousands on the final leg of the Selma to Montgomery march for voting rights in Alabama.",
+    "wow_facts": [
+      "The march was about 54 miles long.",
+      "President Johnson signed the Voting Rights Act later that year.",
+      "Peaceful protest helped change unfair laws."
+    ],
+    "map": {
+      "lat": 32.37,
+      "lng": -86.3,
+      "label": "Montgomery, Alabama"
+    },
+    "people": [
+      {
+        "name": "Martin Luther King Jr.",
+        "role": "Civil rights leader"
+      }
+    ],
+    "quiz": {
+      "type": "order",
+      "items": [
+        "Marchers left Selma",
+        "They walked to Montgomery",
+        "Voting rights laws strengthened"
+      ]
+    },
+    "sources": [
+      "https://www.nps.gov/semo/learn/historyculture/index.htm"
+    ]
+  },
+  "04-12": {
+    "title_kid": "The day humans first walked in space!",
+    "year": 1961,
+    "theme": "science",
+    "summary_30s": "Soviet cosmonaut Yuri Gagarin became the first human in space on April 12, 1961, orbiting Earth in the Vostok 1 spacecraft.",
+    "wow_facts": [
+      "His flight lasted about 108 minutes.",
+      "April 12 is now International Day of Human Space Flight.",
+      "Eight years later, Americans landed on the Moon."
+    ],
+    "map": {
+      "lat": 55.75,
+      "lng": 37.62,
+      "label": "Moscow, Soviet Union"
+    },
+    "quiz": {
+      "type": "timeline",
+      "years": [
+        1957,
+        1961,
+        1969
+      ],
+      "labels": [
+        "First satellite",
+        "First human in space",
+        "Moon landing"
+      ]
+    },
+    "sources": [
+      "https://www.un.org/en/observances/human-spaceflight-day"
+    ]
+  },
+  "04-15": {
+    "title_kid": "The day a ship sank \u2014 and safety changed",
+    "year": 1912,
+    "theme": "world",
+    "sensitive": true,
+    "summary_30s": "The RMS Titanic sank in the North Atlantic on April 15, 1912, after hitting an iceberg. Over 1,500 people died. New safety rules for ships followed.",
+    "wow_facts": [
+      "The ship was called 'unsinkable' \u2014 but no ship truly is.",
+      "There weren't enough lifeboats for everyone.",
+      "International ice patrols began after the disaster."
+    ],
+    "map": {
+      "lat": 41.73,
+      "lng": -49.95,
+      "label": "North Atlantic Ocean"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "The Titanic hit an iceberg.",
+          "correct": true
+        },
+        {
+          "text": "Everyone on board survived.",
+          "correct": false
+        },
+        {
+          "text": "The tragedy led to better ship safety rules.",
+          "correct": true
+        }
+      ]
+    },
+    "sources": [
+      "https://www.britannica.com/topic/Titanic"
+    ]
+  },
+  "05-01": {
+    "title_kid": "The day workers' rights got a spotlight",
+    "year": 1886,
+    "theme": "world",
+    "summary_30s": "May Day (May 1) honors workers around the world. In 1886, labor rallies in Chicago pushed for an eight-hour workday.",
+    "wow_facts": [
+      "Many countries celebrate workers on May 1.",
+      "The eight-hour day movement changed how people work.",
+      "Unions help workers speak together for fair treatment."
+    ],
+    "map": {
+      "lat": 41.88,
+      "lng": -87.63,
+      "label": "Chicago, Illinois"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "May Day is linked to workers' rights.",
+          "correct": true
+        },
+        {
+          "text": "The eight-hour workday movement included Chicago.",
+          "correct": true
+        },
+        {
+          "text": "May Day celebrates only sports.",
+          "correct": false
+        }
+      ]
+    },
+    "sources": [
+      "https://www.loc.gov/item/today-in-history/may-day/"
+    ]
+  },
+  "05-20": {
+    "title_kid": "The day an aviator flew alone across the ocean!",
+    "year": 1927,
+    "theme": "courage",
+    "summary_30s": "Charles Lindbergh landed in Paris on May 20, 1927, after flying solo nonstop from New York \u2014 the first person to cross the Atlantic alone by plane.",
+    "wow_facts": [
+      "His plane was called the Spirit of St. Louis.",
+      "The flight took about 33\u00bd hours.",
+      "Crowds in Paris cheered when he landed."
+    ],
+    "map": {
+      "lat": 48.86,
+      "lng": 2.35,
+      "label": "Paris, France"
+    },
+    "quiz": {
+      "type": "order",
+      "items": [
+        "Took off from New York",
+        "Flew over the ocean alone",
+        "Landed in Paris"
+      ]
+    },
+    "sources": [
+      "https://www.nps.gov/museum/exhibits/lindbergh/"
+    ]
+  },
+  "05-28": {
+    "title_kid": "The day a famous orange bridge opened!",
+    "year": 1937,
+    "theme": "invention",
+    "summary_30s": "The Golden Gate Bridge opened to pedestrians on May 27, 1937, in San Francisco. The next day, May 28, cars rolled across for the first time. It was once the longest suspension bridge in the world.",
+    "wow_facts": [
+      "It's painted 'International Orange' so ships can see it in fog.",
+      "The bridge spans about 1.7 miles over the Golden Gate strait.",
+      "Construction took about four years during the Great Depression."
+    ],
+    "map": {
+      "lat": 37.82,
+      "lng": -122.48,
+      "label": "San Francisco, California"
+    },
+    "quiz": {
+      "type": "order",
+      "items": [
+        "Towers rise from the water",
+        "Cables are spun across the strait",
+        "The deck opens to traffic"
+      ]
+    },
+    "sources": [
+      "https://www.goldengate.org/bridge/history-research/this-day-in-history/"
+    ]
+  },
+  "06-19": {
+    "title_kid": "Juneteenth \u2014 freedom finally announced",
+    "year": 1865,
+    "theme": "courage",
+    "summary_30s": "On June 19, 1865, Union troops arrived in Galveston, Texas, and announced that enslaved people were free \u2014 more than two years after the Emancipation Proclamation.",
+    "wow_facts": [
+      "Juneteenth is now a U.S. federal holiday.",
+      "Families celebrate with food, music, and community.",
+      "The name blends 'June' and 'nineteenth.'"
+    ],
+    "map": {
+      "lat": 29.3,
+      "lng": -94.8,
+      "label": "Galveston, Texas"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "Juneteenth marks freedom news reaching Texas.",
+          "correct": true
+        },
+        {
+          "text": "It happened before the Civil War ended.",
+          "correct": false
+        },
+        {
+          "text": "Juneteenth celebrates African American freedom and culture.",
+          "correct": true
+        }
+      ]
+    },
+    "sources": [
+      "https://www.nps.gov/subjects/npscelebrates/juneteenth.htm"
+    ]
+  },
+  "07-04": {
+    "title_kid": "The day America said 'We're independent!'",
+    "year": 1776,
+    "theme": "world",
+    "summary_30s": "On July 4, 1776, the Continental Congress adopted the Declaration of Independence, saying the thirteen colonies were free from British rule.",
+    "wow_facts": [
+      "John Adams thought July 2 would be the big day.",
+      "Most delegates signed later \u2014 not on July 4.",
+      "Fireworks traditions grew from early celebrations."
+    ],
+    "map": {
+      "lat": 39.95,
+      "lng": -75.17,
+      "label": "Philadelphia, Pennsylvania"
+    },
+    "people": [
+      {
+        "name": "Thomas Jefferson",
+        "role": "Main author of the Declaration"
+      }
+    ],
+    "quiz": {
+      "type": "timeline",
+      "years": [
+        1775,
+        1776,
+        1783
+      ],
+      "labels": [
+        "Revolutionary War begins",
+        "Declaration adopted",
+        "War ends"
+      ]
+    },
+    "sources": [
+      "https://www.archives.gov/founding-docs/declaration"
+    ]
+  },
+  "07-20": {
+    "title_kid": "The day humans walked on the Moon!",
+    "year": 1969,
+    "theme": "science",
+    "summary_30s": "On July 20, 1969, Neil Armstrong and Buzz Aldrin walked on the Moon while Michael Collins orbited above. Armstrong said, 'That's one small step for man, one giant leap for mankind.'",
+    "wow_facts": [
+      "About 600 million people watched on TV worldwide.",
+      "They left footprints and a U.S. flag \u2014 and brought back Moon rocks.",
+      "NASA's Apollo program used huge Saturn V rockets."
+    ],
+    "map": {
+      "lat": 0.68,
+      "lng": 23.47,
+      "label": "Sea of Tranquility, Moon"
+    },
+    "quiz": {
+      "type": "match",
+      "pairs": [
+        {
+          "left": "Neil Armstrong",
+          "right": "First on the Moon"
+        },
+        {
+          "left": "Buzz Aldrin",
+          "right": "Second on the Moon"
+        },
+        {
+          "left": "Michael Collins",
+          "right": "Stayed in orbit"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.nasa.gov/mission_pages/apollo/apollo11.html"
+    ]
+  },
+  "08-06": {
+    "title_kid": "The day we learned about the Internet's address book",
+    "year": 1991,
+    "theme": "invention",
+    "summary_30s": "On August 6, 1991, Tim Berners-Lee posted info about the World Wide Web \u2014 a system of linked pages that became the Internet we use today.",
+    "wow_facts": [
+      "He invented it while working in Switzerland.",
+      "The first website explained what the Web was.",
+      "Before the Web, the Internet existed but wasn't easy for everyone."
+    ],
+    "map": {
+      "lat": 46.23,
+      "lng": 6.05,
+      "label": "CERN, Switzerland"
+    },
+    "people": [
+      {
+        "name": "Tim Berners-Lee",
+        "role": "Inventor of the World Wide Web"
+      }
+    ],
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "The World Wide Web helps pages link together.",
+          "correct": true
+        },
+        {
+          "text": "Tim Berners-Lee invented the Web in the 1990s.",
+          "correct": true
+        },
+        {
+          "text": "The Web and the Internet are exactly the same thing.",
+          "correct": false
+        }
+      ]
+    },
+    "sources": [
+      "https://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html"
+    ]
+  },
+  "08-18": {
+    "title_kid": "The day women won the right to vote!",
+    "year": 1920,
+    "theme": "courage",
+    "summary_30s": "The 19th Amendment was ratified on August 18, 1920, giving many American women the right to vote. Suffragists had marched and protested for decades.",
+    "wow_facts": [
+      "Susan B. Anthony and many others fought for years.",
+      "Some states had already allowed women to vote before 1920.",
+      "Voting rights for all women wasn't complete \u2014 Native and Asian American women faced barriers longer."
+    ],
+    "map": {
+      "lat": 36.17,
+      "lng": -86.78,
+      "label": "Nashville, Tennessee (final state vote)"
+    },
+    "quiz": {
+      "type": "order",
+      "items": [
+        "Suffragists organized for decades",
+        "19th Amendment passed Congress",
+        "Ratified \u2014 women could vote nationwide"
+      ]
+    },
+    "sources": [
+      "https://www.archives.gov/milestone-documents/19th-amendment"
+    ]
+  },
+  "08-28": {
+    "title_kid": "The day a dream echoed around the world",
+    "year": 1963,
+    "theme": "courage",
+    "summary_30s": "Martin Luther King Jr. gave his 'I Have a Dream' speech at the March on Washington on August 28, 1963, calling for equality and justice.",
+    "wow_facts": [
+      "More than 200,000 people gathered at the Lincoln Memorial.",
+      "The march pushed for jobs and freedom for Black Americans.",
+      "The speech is one of the most famous in U.S. history."
+    ],
+    "map": {
+      "lat": 38.89,
+      "lng": -77.05,
+      "label": "Washington, D.C."
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "The speech was given in Washington, D.C.",
+          "correct": true
+        },
+        {
+          "text": "It was part of the civil rights movement.",
+          "correct": true
+        },
+        {
+          "text": "Only a dozen people attended.",
+          "correct": false
+        }
+      ]
+    },
+    "sources": [
+      "https://www.nps.gov/mlkm/learn/historyculture/march-on-washington.htm"
+    ]
+  },
+  "09-01": {
+    "title_kid": "The day World War II began in Europe",
+    "year": 1939,
+    "theme": "world",
+    "sensitive": true,
+    "summary_30s": "Germany invaded Poland on September 1, 1939, starting World War II in Europe. The war lasted six years and changed the entire world.",
+    "wow_facts": [
+      "Britain and France declared war on Germany two days later.",
+      "The war ended in 1945 with Allied victory.",
+      "We study WWII to understand peace and prevent hatred."
+    ],
+    "map": {
+      "lat": 52.23,
+      "lng": 21.01,
+      "label": "Warsaw, Poland"
+    },
+    "quiz": {
+      "type": "timeline",
+      "years": [
+        1939,
+        1941,
+        1945
+      ],
+      "labels": [
+        "War begins in Europe",
+        "U.S. enters after Pearl Harbor",
+        "War ends"
+      ]
+    },
+    "sources": [
+      "https://www.nationalww2museum.org/war/topics/poland-invasion"
+    ]
+  },
+  "09-08": {
+    "title_kid": "The day a star-shaped flag was born",
+    "year": 1814,
+    "theme": "arts",
+    "summary_30s": "During the War of 1812, Francis Scott Key wrote 'The Star-Spangled Banner' on September 8, 1814, after seeing the American flag still flying over Fort McHenry.",
+    "wow_facts": [
+      "It became the U.S. national anthem in 1931.",
+      "The flag had 15 stars and 15 stripes then.",
+      "Key watched the battle from a British ship."
+    ],
+    "map": {
+      "lat": 39.26,
+      "lng": -76.58,
+      "label": "Baltimore, Maryland"
+    },
+    "quiz": {
+      "type": "match",
+      "pairs": [
+        {
+          "left": "Francis Scott Key",
+          "right": "Wrote the anthem"
+        },
+        {
+          "left": "Fort McHenry",
+          "right": "Where the flag flew"
+        },
+        {
+          "left": "War of 1812",
+          "right": "When it was written"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.si.edu/spotlight/star-spangled-banner"
+    ]
+  },
+  "10-14": {
+    "title_kid": "The day we remember indigenous peoples",
+    "year": 1492,
+    "theme": "world",
+    "summary_30s": "Many observe Indigenous Peoples' Day on the second Monday of October (near October 14) to honor Native nations and their histories \u2014 instead of only celebrating Columbus.",
+    "wow_facts": [
+      "Native people lived in the Americas for thousands of years before 1492.",
+      "Hundreds of distinct nations with unique languages and cultures exist.",
+      "Learning Native history helps us respect land and traditions."
+    ],
+    "map": {
+      "lat": 39.0,
+      "lng": -98.0,
+      "label": "United States"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "Indigenous Peoples' Day honors Native cultures.",
+          "correct": true
+        },
+        {
+          "text": "No one lived in the Americas before European contact.",
+          "correct": false
+        },
+        {
+          "text": "Native nations have rich histories still today.",
+          "correct": true
+        }
+      ]
+    },
+    "sources": [
+      "https://www.nps.gov/subjects/npscelebrates/indigenous-peoples-day.htm"
+    ]
+  },
+  "10-31": {
+    "title_kid": "The day a church door changed Europe",
+    "year": 1517,
+    "theme": "world",
+    "summary_30s": "On October 31, 1517, Martin Luther reportedly posted his 95 Theses in Germany, challenging church practices and helping start the Protestant Reformation.",
+    "wow_facts": [
+      "Printing presses spread his ideas quickly.",
+      "The Reformation split Western Christianity.",
+      "It also changed education \u2014 more people learned to read."
+    ],
+    "map": {
+      "lat": 51.87,
+      "lng": 12.64,
+      "label": "Wittenberg, Germany"
+    },
+    "quiz": {
+      "type": "order",
+      "items": [
+        "Luther posts his ideas",
+        "Printing spreads them",
+        "Religious and cultural change across Europe"
+      ]
+    },
+    "sources": [
+      "https://www.britannica.com/event/Reformation"
+    ]
+  },
+  "11-09": {
+    "title_kid": "The day a wall came down!",
+    "year": 1989,
+    "theme": "courage",
+    "summary_30s": "On November 9, 1989, East Germany opened the Berlin Wall. Families and friends separated for decades could finally reunite.",
+    "wow_facts": [
+      "The Wall divided Berlin from 1961 to 1989.",
+      "People chipped off pieces as souvenirs.",
+      "It symbolized the end of the Cold War in Europe."
+    ],
+    "map": {
+      "lat": 52.52,
+      "lng": 13.41,
+      "label": "Berlin, Germany"
+    },
+    "quiz": {
+      "type": "timeline",
+      "years": [
+        1961,
+        1989,
+        1990
+      ],
+      "labels": [
+        "Wall built",
+        "Wall opens",
+        "Germany reunifies"
+      ]
+    },
+    "sources": [
+      "https://www.nps.gov/articles/berlin-wall.htm"
+    ]
+  },
+  "11-19": {
+    "title_kid": "The day a famous speech was short but powerful",
+    "year": 1863,
+    "theme": "courage",
+    "summary_30s": "President Lincoln delivered the Gettysburg Address on November 19, 1863, at a battlefield cemetery. In about two minutes, he said democracy must survive.",
+    "wow_facts": [
+      "The speech is only about 272 words.",
+      "It begins 'Four score and seven years ago\u2026'",
+      "It honored soldiers who died at Gettysburg."
+    ],
+    "map": {
+      "lat": 39.81,
+      "lng": -77.23,
+      "label": "Gettysburg, Pennsylvania"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "Lincoln gave the speech at Gettysburg.",
+          "correct": true
+        },
+        {
+          "text": "It lasted several hours.",
+          "correct": false
+        },
+        {
+          "text": "It talks about government 'of the people, by the people.'",
+          "correct": true
+        }
+      ]
+    },
+    "sources": [
+      "https://www.nps.gov/gett/learn/historyculture/gettysburg-address.htm"
+    ]
+  },
+  "12-01": {
+    "title_kid": "The day Rosa Parks stayed seated",
+    "year": 1955,
+    "theme": "courage",
+    "summary_30s": "On December 1, 1955, Rosa Parks refused to give up her bus seat in Montgomery, Alabama. Her arrest sparked a bus boycott led by Dr. King.",
+    "wow_facts": [
+      "The boycott lasted 381 days.",
+      "Supreme Court ruled bus segregation illegal.",
+      "Parks became a symbol of quiet courage."
+    ],
+    "map": {
+      "lat": 32.38,
+      "lng": -86.3,
+      "label": "Montgomery, Alabama"
+    },
+    "people": [
+      {
+        "name": "Rosa Parks",
+        "role": "Civil rights activist"
+      }
+    ],
+    "quiz": {
+      "type": "order",
+      "items": [
+        "Parks arrested on the bus",
+        "Community boycotts buses",
+        "Segregation on buses ruled illegal"
+      ]
+    },
+    "sources": [
+      "https://www.loc.gov/collections/rosa-parks-papers/articles-and-essays/"
+    ]
+  },
+  "12-07": {
+    "title_kid": "The day that brought America into WWII",
+    "year": 1941,
+    "theme": "world",
+    "sensitive": true,
+    "summary_30s": "Japan attacked Pearl Harbor, Hawaii, on December 7, 1941. More than 2,400 Americans died. The U.S. entered World War II the next day.",
+    "wow_facts": [
+      "President Roosevelt called it 'a date which will live in infamy.'",
+      "The USS Arizona memorial honors those lost.",
+      "The war ended in 1945 after years of fighting worldwide."
+    ],
+    "map": {
+      "lat": 21.35,
+      "lng": -157.97,
+      "label": "Pearl Harbor, Hawaii"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "The attack was on December 7, 1941.",
+          "correct": true
+        },
+        {
+          "text": "The U.S. declared war on Japan soon after.",
+          "correct": true
+        },
+        {
+          "text": "Pearl Harbor is in California.",
+          "correct": false
+        }
+      ]
+    },
+    "sources": [
+      "https://www.nps.gov/valr/learn/historyculture/index.htm"
+    ]
+  },
+  "12-10": {
+    "title_kid": "The day the world promised human rights",
+    "year": 1948,
+    "theme": "courage",
+    "summary_30s": "The United Nations adopted the Universal Declaration of Human Rights on December 10, 1948, saying all people deserve dignity, freedom, and equality.",
+    "wow_facts": [
+      "Eleanor Roosevelt helped lead the effort.",
+      "It has been translated into more than 500 languages.",
+      "Human Rights Day is celebrated every December 10."
+    ],
+    "map": {
+      "lat": 40.75,
+      "lng": -73.97,
+      "label": "United Nations, New York"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "The declaration lists basic rights for all people.",
+          "correct": true
+        },
+        {
+          "text": "It was adopted in 1948.",
+          "correct": true
+        },
+        {
+          "text": "Only ten countries supported it.",
+          "correct": false
+        }
+      ]
+    },
+    "sources": [
+      "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    ]
+  },
+  "12-17": {
+    "title_kid": "The day the Wright brothers flew!",
+    "year": 1903,
+    "theme": "invention",
+    "summary_30s": "Orville and Wilbur Wright made the first powered airplane flights at Kitty Hawk, North Carolina, on December 17, 1903. Orville's first flight lasted 12 seconds.",
+    "wow_facts": [
+      "They built their own engine and propellers.",
+      "The plane was called the Wright Flyer.",
+      "Today we fly around the world in hours because of them."
+    ],
+    "map": {
+      "lat": 36.02,
+      "lng": -75.67,
+      "label": "Kitty Hawk, North Carolina"
+    },
+    "quiz": {
+      "type": "order",
+      "items": [
+        "Brothers test gliders",
+        "Powered Flyer is ready",
+        "First powered flight \u2014 12 seconds!"
+      ]
+    },
+    "sources": [
+      "https://www.nps.gov/wrbr/learn/historyculture/"
+    ]
+  },
+  "12-25": {
+    "title_kid": "The day a famous truce stopped the fighting",
+    "year": 1914,
+    "theme": "courage",
+    "sensitive": true,
+    "summary_30s": "During World War I, some soldiers on both sides stopped fighting on Christmas 1914 and met in no-man's-land to sing and exchange gifts \u2014 the Christmas Truce.",
+    "wow_facts": [
+      "It wasn't official \u2014 officers ordered fighting to resume.",
+      "Soldiers played soccer in some places.",
+      "It shows even enemies can choose peace for a moment."
+    ],
+    "map": {
+      "lat": 50.75,
+      "lng": 2.9,
+      "label": "Western Front, Belgium/France"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "Some WWI soldiers stopped fighting on Christmas 1914.",
+          "correct": true
+        },
+        {
+          "text": "The war ended that day.",
+          "correct": false
+        },
+        {
+          "text": "The truce shows soldiers' shared humanity.",
+          "correct": true
+        }
+      ]
+    },
+    "sources": [
+      "https://www.iwm.org.uk/history/christmas-truce-1914"
+    ]
+  },
+  "default": {
+    "title_kid": "The day explorers reached the South Pole!",
+    "year": 1911,
+    "theme": "science",
+    "summary_30s": "Norwegian explorer Roald Amundsen's team reached the South Pole on December 14, 1911, beating Robert Scott's expedition by about five weeks.",
+    "wow_facts": [
+      "Amundsen used dogsleds; Scott's team mostly man-hauled.",
+      "Antarctica is the coldest continent on Earth.",
+      "Today, scientists study climate there."
+    ],
+    "map": {
+      "lat": -90.0,
+      "lng": 0.0,
+      "label": "South Pole, Antarctica"
+    },
+    "quiz": {
+      "type": "true_false",
+      "statements": [
+        {
+          "text": "Amundsen reached the South Pole in 1911.",
+          "correct": true
+        },
+        {
+          "text": "The South Pole is hot year-round.",
+          "correct": false
+        },
+        {
+          "text": "Exploration there helped future science.",
+          "correct": true
+        }
+      ]
+    },
+    "sources": [
+      "https://www.britannica.com/biography/Roald-Amundsen"
+    ]
+  }
+};
+
+</script>
+    <script>
+      document.getElementById("btn-home-again")?.addEventListener("click", () => {
+        const s = document.getElementById("streak-count")?.textContent;
+        const r = document.getElementById("streak-count-reward");
+        if (r && s) r.textContent = s;
+      });
+      const obs = new MutationObserver(() => {
+        const s = document.getElementById("streak-count")?.textContent;
+        const r = document.getElementById("streak-count-reward");
+        if (r && s) r.textContent = s;
+      });
+      obs.observe(document.getElementById("streak-count"), { childList: true });
+    </script>
+  </body>
+</html>

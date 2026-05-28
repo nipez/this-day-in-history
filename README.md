@@ -55,3 +55,5 @@ Recommended stack: **Next.js PWA** or **Expo**, **Supabase**, **Sanity CMS**, da
 
 Deployed automatically via GitHub Pages on every push to `main`.
 
+**First time on mobile?** See [docs/MOBILE-VIEWING.md](docs/MOBILE-VIEWING.md) (repo must be public for free Pages).
+
