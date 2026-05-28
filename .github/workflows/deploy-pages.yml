@@ -1,4 +1,4 @@
-name: Deploy prototype to GitHub Pages
+name: Deploy site to GitHub Pages
 
 on:
   push:
@@ -6,21 +6,28 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Deploy to gh-pages branch
-        uses: JamesIves/github-pages-deploy-action@v4
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
         with:
-          folder: .
-          branch: gh-pages
-          clean: true
-          exclude: .github/**
-          single-commit: true
-          commit-message: "Deploy site from main"
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
