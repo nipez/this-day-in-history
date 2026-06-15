@@ -7,6 +7,7 @@
 | **Marketing site** | [/](index.html) — one-pager for parents |
 | **App prototype** | [/prototype/](prototype/) — full daily flow + paywall |
 | **Next steps** | [docs/NEXT-STEPS.md](docs/NEXT-STEPS.md) |
+| **Validate before build** | [docs/VALIDATION-PLAYBOOK.md](docs/VALIDATION-PLAYBOOK.md) |
 
 GitHub Pages (when enabled): `https://nipez.github.io/this-day-in-history/`
 
@@ -17,6 +18,7 @@ GitHub Pages (when enabled): `https://nipez.github.io/this-day-in-history/`
 | Path | Description |
 |------|-------------|
 | [`docs/PRD.md`](docs/PRD.md) | Product requirements (MVP scope, metrics, roadmap) |
+| [`docs/VALIDATION-PLAYBOOK.md`](docs/VALIDATION-PLAYBOOK.md) | Parent testing script, metrics, Go/Pivot/Kill criteria |
 | [`content/events.yaml`](content/events.yaml) | 30-day curated event seed (CMS-ready schema) |
 | [`prototype/`](prototype/) | **Visual HTML prototype** — interactive daily flow |
 

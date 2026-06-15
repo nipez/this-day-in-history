@@ -31,11 +31,13 @@ See [MOBILE-VIEWING.md](./MOBILE-VIEWING.md) for details.
 
 ### Phase 1 — Validate (now)
 
+**→ Run [VALIDATION-PLAYBOOK.md](./VALIDATION-PLAYBOOK.md)** (8–12 families, ~1 week)
+
 - [x] HTML prototype (story → quiz → stamp)
 - [x] Paywall wireframe
 - [x] Marketing landing page
 - [x] 30-day content seed (`content/events.yaml`)
-- [ ] Share with 5–10 parents; watch completion of daily flow
+- [ ] Run validation playbook; score Go / Pivot / Kill
 
 ### Phase 2 — MVP app (4–8 weeks)
 
